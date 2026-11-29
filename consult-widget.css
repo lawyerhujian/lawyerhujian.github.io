@@ -1,0 +1,65 @@
+/* 全站共享：浮动咨询入口 + 微信二维码卡片 */
+:root{--navy:#17332a;--navy2:#234a3b;--gold:#bf9f5f;}
+.hj-consult-fab{
+  position:fixed;right:20px;bottom:22px;z-index:120;
+  display:inline-flex;align-items:center;gap:9px;
+  background:var(--navy);color:#fff;border:1px solid rgba(191,159,95,.55);
+  border-radius:999px;padding:12px 20px;font-size:15px;font-weight:700;
+  font-family:inherit;box-shadow:0 8px 24px rgba(23,51,42,.28);
+  cursor:pointer;transition:background .2s,box-shadow .2s;
+  animation:hj-float 7s ease-in-out infinite;
+  will-change:transform;
+}
+/* 小范围漂浮：只在右下角约 20px 内移动，不遮挡正文，也不影响弹窗定位 */
+@keyframes hj-float{
+  0%{transform:translate3d(0,0,0);}
+  20%{transform:translate3d(7px,-9px,0);}
+  40%{transform:translate3d(15px,-3px,0);}
+  60%{transform:translate3d(10px,8px,0);}
+  80%{transform:translate3d(-5px,6px,0);}
+  100%{transform:translate3d(0,0,0);}
+}
+.hj-consult-fab:hover{background:var(--navy2);box-shadow:0 12px 30px rgba(23,51,42,.34);animation-play-state:paused;}
+.hj-consult-fab.is-open{animation-play-state:paused;}
+.hj-consult-fab:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+.hj-fab-dot{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(191,159,95,.18);}
+.hj-consult-pop{
+  position:fixed;right:20px;bottom:76px;z-index:121;
+  width:300px;max-width:calc(100vw - 32px);max-height:calc(100vh - 100px);overflow:auto;
+  background:#fff;border:1px solid #e1e7e2;border-top:4px solid var(--gold);
+  border-radius:16px;box-shadow:0 18px 50px rgba(23,51,42,.24);
+  padding:18px 18px 16px;display:none;
+}
+.hj-consult-pop.open{display:block;animation:hj-pop .18s ease;}
+@keyframes hj-pop{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+.hj-consult-pop h3{font-size:16px;color:var(--navy);margin:0 0 4px;padding-right:18px;}
+.hj-consult-pop .hj-sub{font-size:12.5px;color:#64736b;margin-bottom:10px;line-height:1.55;}
+.hj-consult-pop .hj-qr{display:block;width:100%;height:auto;border:1px solid #e1e7e2;border-radius:10px;background:#fff;}
+.hj-consult-pop .hj-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
+.hj-consult-pop .hj-links a{
+  font-size:12.5px;color:var(--navy);text-decoration:none;
+  border:1px solid #e1e7e2;border-radius:999px;padding:6px 11px;
+}
+.hj-consult-pop .hj-links a:hover{border-color:var(--gold);color:#8a6a24;}
+.hj-consult-pop .hj-close{
+  position:absolute;top:7px;right:9px;background:none;border:none;
+  font-size:21px;color:#64736b;cursor:pointer;line-height:1;padding:2px 6px;
+}
+.hj-consult-pop .hj-close:hover{color:var(--navy);}
+/* 首页 hero 内主行动按钮 */
+.hj-hero-cta{
+  display:inline-flex;align-items:center;gap:8px;margin-top:18px;
+  background:var(--gold);color:#1e2a24;border:none;border-radius:24px;
+  padding:11px 24px;font-size:15px;font-weight:700;font-family:inherit;
+  cursor:pointer;transition:background .2s,transform .2s;
+}
+.hj-hero-cta:hover{background:#d3b472;transform:translateY(-1px);}
+.hj-hero-cta:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+@media(max-width:560px){
+  .hj-consult-fab{right:14px;bottom:14px;padding:11px 16px;font-size:14px;}
+  .hj-consult-pop{right:14px;bottom:68px;}
+}
+/* 系统开启「减少动画」时停止漂浮，保持可访问性 */
+@media(prefers-reduced-motion:reduce){
+  .hj-consult-fab{animation:none;}
+}

@@ -1,0 +1,8 @@
+# GitHub Pages 用户站点根目录 robots.txt
+# 生效地址：https://lawyerhujian.github.io/robots.txt
+# 作用：告知搜索引擎 sitemap 位于 /site/ 子目录
+
+User-agent: *
+Allow: /
+
+Sitemap: https://lawyerhujian.github.io/site/sitemap.xml

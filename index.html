@@ -1,23 +1,653 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="ja">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>正在跳转至胡键律师个人网站</title>
-  <meta http-equiv="refresh" content="0; url=https://lawyerhujian.github.io/site/">
-  <link rel="canonical" href="https://lawyerhujian.github.io/site/">
-  <script>
-    window.location.replace('https://lawyerhujian.github.io/site/');
-  </script>
-  <style>
-    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
-           font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
-           background: #f7f7f5; color: #2c2c2a; }
-    p { font-size: 15px; line-height: 1.8; text-align: center; padding: 0 20px; }
-    a { color: #185fa5; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>胡键律师简介 · 多语言版 / Attorney Hu Jian · Multilingual Profile</title>
+<link rel="canonical" href="https://lawyerhujian.github.io/">
+<meta property="og:url" content="https://lawyerhujian.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<link rel="alternate" hreflang="x-default" href="https://lawyerhujian.github.io/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'nonce-17dd9fe9ea433108d2e6df376793b788f529f855e53fa6d5'; connect-src 'self'">
+<link rel="stylesheet" href="consult-widget.css?v=3">
+<style>
+  :root{
+    --navy:#17332a; --navy2:#234a3b; --gold:#bf9f5f; --ink:#1e2a24;
+    --muted:#64736b; --line:#e1e7e2; --bg:#f5f7f4; --card:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Noto Sans CJK SC","Microsoft YaHei","Hiragino Sans","Malgun Gothic",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink); background:var(--bg); line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .topbar{
+    position:sticky; top:0; z-index:50; background:var(--navy); color:#fff;
+    box-shadow:0 2px 12px rgba(0,0,0,.15);
+  }
+  .topbar-inner{max-width:1080px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+  .brand{font-weight:700;letter-spacing:.5px;font-size:15px;color:#fff;white-space:nowrap;}
+  .brand small{display:block;font-weight:400;color:var(--gold);font-size:11px;letter-spacing:1px;}
+  .langs{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto;}
+  .langs button{
+    background:rgba(255,255,255,.08); color:#dfe8e1; border:1px solid rgba(255,255,255,.18);
+    padding:6px 12px; border-radius:20px; font-size:13px; cursor:pointer; transition:.2s; white-space:nowrap;
+  }
+  .langs button:hover{background:rgba(255,255,255,.2);}
+  .langs button.active{background:var(--gold); color:#1a1a1a; border-color:var(--gold); font-weight:700;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px 60px;}
+  .pane{display:none;animation:fade .35s ease;}
+  .pane.active{display:block;}
+  @keyframes fade{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+  .hero{
+    background:linear-gradient(135deg,var(--navy),var(--navy2)); color:#fff;
+    border-radius:0 0 18px 18px; padding:36px 34px; text-align:left; margin-bottom:26px;
+    display:flex; align-items:center; justify-content:center; gap:38px; flex-wrap:wrap;
+  }
+  .hero .hero-txt{flex:1 1 300px; max-width:600px;}
+  .hero .hero-photo{height:238px; width:auto; max-width:40%; object-fit:cover; border-radius:14px; border:1px solid rgba(255,255,255,.28); box-shadow:0 10px 28px rgba(0,0,0,.35);}
+  @media(max-width:720px){
+    .hero{flex-direction:column-reverse; text-align:center; padding:30px 22px; gap:22px;}
+    .hero .hero-photo{height:200px; max-width:82%;}
+  }
+  .hero .name{font-size:30px;font-weight:800;letter-spacing:1px;}
+  .hero .role{color:#e9efe9;font-size:16px;font-weight:600;margin-top:6px;letter-spacing:2px;}
+  .hero .firm{color:var(--gold);font-size:16px;margin-top:8px;letter-spacing:1px;}
+  .hero .tag{margin-top:16px;font-size:14px;color:#cfdad2;}
+  .hero .tag span{display:inline-block;margin:4px 6px;padding:4px 12px;border:1px solid rgba(191,159,95,.5);border-radius:20px;}
+  section.block{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px;margin-bottom:20px;}
+  h2.sec{font-size:20px;color:var(--navy);border-left:5px solid var(--gold);padding-left:12px;margin-bottom:16px;}
+  p.lead{color:#34413b;margin-bottom:10px;}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px;}
+  .card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fafbf8;}
+  .card h4{color:var(--navy2);font-size:15px;margin-bottom:6px;}
+  .card p{font-size:14px;color:var(--muted);}
+  .ratio{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:8px 0 14px;}
+  .ratio .box{border-radius:14px;padding:22px;color:#fff;}
+  .ratio .box.a{background:linear-gradient(135deg,var(--navy2),var(--navy));}
+  .ratio .box.b{background:linear-gradient(135deg,#a3853f,var(--gold));}
+  .ratio .pct{font-size:40px;font-weight:800;}
+  .ratio .bt{font-size:16px;margin:4px 0 8px;font-weight:700;}
+  .ratio .bd{font-size:13px;opacity:.92;}
+  .numlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;}
+  .item{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fafbf8;}
+  .item .no{display:inline-block;background:var(--navy);color:#fff;width:26px;height:26px;border-radius:50%;text-align:center;line-height:26px;font-size:13px;font-weight:700;margin-right:8px;}
+  .item h4{display:inline;color:var(--navy2);font-size:15px;}
+  .item p{font-size:14px;color:var(--muted);margin-top:8px;}
+  .scope li{margin:10px 0;padding-left:6px;list-style:none;border-bottom:1px dashed var(--line);padding-bottom:10px;}
+  .scope li b{color:var(--navy2);}
+  .cases .case{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px;background:#fafbf8;}
+  .cases .case h4{color:var(--navy);font-size:16px;margin-bottom:8px;}
+  .cases .case ul{margin:6px 0 0 18px;font-size:14px;color:var(--muted);}
+  .cases .foot{font-size:14px;color:#34413b;margin-top:6px;font-style:italic;}
+  .indgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:18px;}
+  .indgrid .ind{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fafbf8;}
+  .indgrid .ind h4{color:var(--gold);font-size:15px;margin-bottom:6px;}
+  .indgrid .ind p{font-size:13px;color:var(--muted);}
+  .clients{border-top:1px dashed var(--line);padding-top:16px;}
+  .clients h4{color:var(--navy2);font-size:15px;margin-bottom:10px;}
+  .client{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line);}
+  .client .cn{font-weight:700;color:var(--navy);min-width:160px;font-size:14px;}
+  .client .cd{font-size:13px;color:var(--muted);}
+  .client .cend{font-size:13px;color:#34413b;margin-top:8px;font-style:italic;}
+  .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;}
+  .contact .ci{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fafbf8;}
+  .contact .ci .l{font-size:12px;color:var(--gold);letter-spacing:1px;text-transform:uppercase;}
+  .contact .ci .v{font-size:16px;color:var(--navy);font-weight:700;margin-top:4px;word-break:break-all;}
+  .addr{margin-top:14px;font-size:14px;color:var(--muted);}
+  .cta{margin-top:14px;font-size:14px;color:#34413b;font-style:italic;}
+  .thanks{text-align:center;padding:34px 20px;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:14px;}
+  .thanks .big{font-size:26px;font-weight:800;letter-spacing:2px;}
+  .thanks .sub{color:var(--gold);margin-top:8px;font-size:14px;}
+  footer.footnote{max-width:1080px;margin:0 auto;padding:18px;color:var(--muted);font-size:12px;text-align:center;}
+  @media(max-width:560px){
+    .hero .name{font-size:24px;}
+    .ratio{grid-template-columns:1fr;}
+    section.block{padding:20px 16px;}
+  }
+  /* 联系咨询 */
+  .consult-sec{max-width:1080px;margin:0 auto 28px;padding:0 18px;}
+  .consult-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 28px;box-shadow:0 6px 24px rgba(23,51,42,.06);}
+  .consult-title{color:var(--navy);font-size:22px;font-weight:800;margin-bottom:8px;}
+  .consult-desc{color:var(--muted);font-size:14px;margin-bottom:20px;}
+  .consult-direct{margin-top:6px;padding-top:18px;border-top:1px dashed var(--line);font-size:14px;color:#34413b;}
+  .consult-direct a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(23,51,42,.25);}
+  .consult-direct a:hover{color:var(--gold);border-bottom-color:var(--gold);}
+  .consult-privacy{font-size:12px;color:var(--muted);margin-top:14px;}
+</style>
 </head>
 <body>
-  <p>正在前往胡键律师个人网站……<br>如未自动跳转，请<a href="https://lawyerhujian.github.io/site/">点击这里</a>。</p>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">胡键律师 · 多语言简介<small>HU JIAN · MULTILINGUAL PROFILE</small></div>
+    <div class="langs" id="langs">
+      <button data-l="zh">中文</button>
+      <button data-l="en">English</button>
+      <button data-l="ja" class="active">日本語</button>
+      
+      
+      
+      </div>
+  </div>
+</div>
+
+<div class="wrap" id="wrap">
+
+<!-- ===================== 中文 ===================== -->
+<section class="pane" data-l="zh">
+  <div class="hero">
+    <div class="hero-txt">
+    <div class="name">胡键律师简介</div>
+    <div class="role">专业数据合规律师</div>
+    <div class="firm">上海博和汉商律师事务所</div>
+    <div class="tag"><span>深耕公司法务</span><span>精研劳动合规</span><span>聚焦数据安全</span></div>
+    <button type="button" class="hj-hero-cta" data-open-consult>立即咨询</button>
+    </div>
+    <img class="hero-photo" src="hujian-photo.jpg" alt="胡键律师照片">
+  </div>
+
+  <section class="block">
+    <h2 class="sec">胡键律师简介</h2>
+    <p class="lead">深耕法律领域二十载，兼具扎实的法律专业功底与前沿的技术视野。专注于为客户提供务实、高效的法律解决方案，在企业合规、商事争议解决及涉外法律服务领域积累了丰富的实战经验。</p>
+    <div class="cards">
+      <div class="card"><h4>专业委员资质</h4><p>现任上海博和汉商律师事务所房地产、劳动人事专业委员会委员，深度参与行业研讨，具备深厚的专业理论积淀。</p></div>
+      <div class="card"><h4>20年实战积淀</h4><p>专注日企法律服务、劳动人事合规、合同审查及商事纠纷解决，拥有丰富的诉讼与非诉实战经验。</p></div>
+      <div class="card"><h4>数据合规专家</h4><p>深耕网络安全、数据安全及个人信息保护领域，兼具网络架构与数据体系知识，为数字化转型保驾护航。</p></div>
+      <div class="card"><h4>双语服务能力</h4><p>精通日语（商务流利），熟练运用英语，精准对接涉外法律需求，为中外企业提供无缝的跨语言法律服务。</p></div>
+    </div>
+    <p class="lead" style="margin-top:14px;">「专业、严谨、高效」—— 致力于为客户提供全方位的法律支持，助力企业稳健发展。</p>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">业务结构</h2>
+    <div class="ratio">
+      <div class="box a"><div class="bt">非诉讼业务</div><div class="bd">深耕企业法律顾问、合规体系搭建、商事谈判及风险防控等预防性法律事务，为企业发展构筑坚实的法律屏障。</div></div>
+      <div class="box b"><div class="bt">争讼业务</div><div class="bd">专注民商事诉讼、仲裁代理及复杂纠纷解决，凭借扎实的法律功底与丰富的庭审经验，高效维护当事人合法权益。</div></div>
+    </div>
+    <p class="lead">以「预防为主、救济为辅」的服务理念，构建全方位、多层次的法律服务体系，为客户提供一站式法律解决方案。</p>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">非诉讼业务范围</h2>
+    <div class="numlist">
+      <div class="item"><span class="no">01</span><h4>企业常年法律顾问</h4><p>涵盖公司法务、劳动人事管理、各类合同审核、商务谈判支持及日常法律咨询。</p></div>
+      <div class="item"><span class="no">02</span><h4>企业专项法律服务</h4><p>提供企业合规体系建设、投融资并购、股权架构设计及企业治理结构优化等服务。</p></div>
+      <div class="item"><span class="no">03</span><h4>合规专项服务</h4><p>专注数据安全合规、网络安全审查、个人信息保护合规及隐私政策体系搭建。</p></div>
+      <div class="item"><span class="no">04</span><h4>知识产权专项</h4><p>提供著作权保护、网络域名争议解决、商标注册及维权等全方位知识产权服务。</p></div>
+      <div class="item"><span class="no">05</span><h4>综合法律服务与争议解决</h4><p>提供商业尽职调查、专业法律翻译（中英互译）、商事协商谈判及各类民商事争议的非诉讼调解服务。</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">争讼业务范围</h2>
+    <div class="numlist">
+      <div class="item"><span class="no">01</span><h4>加工委托、劳动人事</h4><p>专注处理加工承揽合同纠纷，及劳动仲裁、工伤赔偿、劳动合同解除等劳动争议。</p></div>
+      <div class="item"><span class="no">02</span><h4>不动产与工程建设</h4><p>涵盖房产买卖租赁、物业纠纷，以及建筑工程施工合同、工程款结算与质量争议。</p></div>
+      <div class="item"><span class="no">03</span><h4>合同及债权债务</h4><p>解决各类民商事合同违约、欠款追讨、民间借贷、担保责任认定等债权纠纷。</p></div>
+      <div class="item"><span class="no">04</span><h4>知识产权与侵权</h4><p>处理商标、专利、著作权侵权诉讼，以及商业秘密保护、不正当竞争等法律纠纷。</p></div>
+      <div class="item"><span class="no">05</span><h4>股东与投资权益</h4><p>解决股东出资、利润分配、股权转让、公司治理及损害股东利益责任纠纷。</p></div>
+      <div class="item"><span class="no">06</span><h4>执行与破产清算</h4><p>代理法院生效判决执行、企业破产清算、破产重组及债权申报等法律事务。</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">数据安全、网络安全与个人信息保护合规业务</h2>
+    <div class="numlist">
+      <div class="item"><span class="no">01</span><h4>合规审计专项服务</h4><p>针对网络安全、数据安全及个人信息保护开展全面合规审计，识别潜在风险点，输出整改建议与评估报告，助力企业规避合规风险。</p></div>
+      <div class="item"><span class="no">02</span><h4>合规管理体系搭建</h4><p>协助企业构建全流程的网络安全与数据合规管理体系，制定管理制度、操作规范及应急预案，完善组织架构与责任体系。</p></div>
+      <div class="item"><span class="no">03</span><h4>个人信息保护专项治理</h4><p>覆盖APP隐私合规整改、网络平台数据治理、企业内部个人信息管控及跨境数据传输安全评估，确保符合监管要求。</p></div>
+      <div class="item"><span class="no">04</span><h4>争议解决与风险应对</h4><p>处理涉个人信息保护的民事侵权纠纷、行政监管处罚应对，以及相关法律诉讼与合规抗辩，维护企业合法权益。</p></div>
+      <div class="item"><span class="no">05</span><h4>综合合规赋能服务</h4><p>提供定制化合规培训、政策解读、行业合规方案设计及常态化合规咨询，助力企业长效合规经营。</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">数据类业务服务范围</h2>
+    <ul class="scope">
+      <li><b>法律基石与标准遵循</b>：严格对标《网络安全法》《数据安全法》《个人信息保护法》三大核心法规，全面参照 GB/T 35273、GB/T 41391 等国家标准，构建合规实施的法律与技术双重框架。</li>
+      <li><b>重点场景专项合规</b>：针对未成年人保护、App收集规范、个人信息出境等高频场景，提供定制化整改方案，覆盖从政策制定到落地执行的全流程。</li>
+      <li><b>司法执法应对支持</b>：协助企业应对数据相关的司法调查与行政执法检查，提供专业法律指引、证据梳理与应对策略，有效降低法律风险。</li>
+      <li><b>数据资产精细化管理</b>：建立科学的数据分类分级制度，明确数据资产的重要程度与保护等级，实现数据全生命周期的风险精准防控。</li>
+      <li><b>合规体系全维构建</b>：搭建涵盖组织架构、管理制度、业务流程、审计监督的全维度合规体系，确保合规要求融入企业日常运营。</li>
+      <li><b>风险评估与合规审计</b>：开展个人信息保护影响评估（PIA）识别隐私风险，实施定期合规审计，及时发现漏洞并推动整改优化。</li>
+      <li><b>合规培训与意识提升</b>：为企业提供分层级合规培训，覆盖管理层与执行层，提升全员数据合规意识，确保合规要求有效落地。</li>
+      <li><b>动态合规更新机制</b>：持续跟踪法规与监管政策变化，及时调整企业合规策略与体系，确保合规工作始终适应最新监管要求。</li>
+    </ul>
+  </section>
+
+  <section class="block cases">
+    <h2 class="sec">数据类业绩案例</h2>
+    <div class="case">
+      <h4>01 零食销售企业平台业务合规</h4>
+      <ul>
+        <li>开展业务合规需求深度评估，精准识别合规差距与痛点</li>
+        <li>全面梳理业务现状，排查个人信息处理中的潜在风险点</li>
+        <li>制定针对性整改方案，推动隐私政策、告知同意等优化落地</li>
+        <li>搭建完善的个人信息保护合规管理体系，建立长效合规机制</li>
+      </ul>
+    </div>
+    <div class="case">
+      <h4>02 企业员工信息保护及出境备案</h4>
+      <ul>
+        <li>完成员工个人信息全生命周期合规风险排查与整改</li>
+        <li>协助完成数据出境影响评估，编制专业评估报告</li>
+        <li>起草并签署跨境数据传输合规合同，明确各方责任义务</li>
+        <li>建立数据出境合规管理制度，完成监管部门备案申报</li>
+      </ul>
+    </div>
+    <div class="case">
+      <h4>03 平台企业APP全流程合规治理</h4>
+      <ul>
+        <li>开展APP收集使用个人信息合规性专项测评与整改</li>
+        <li>编制个人信息安全影响评估（PIA）报告，防范合规风险</li>
+        <li>优化修订APP隐私政策与用户协议，确保内容合法合规</li>
+        <li>协助应对监管部门合规检查，确保顺利通过整改验收</li>
+      </ul>
+      <p class="foot">深耕数据合规领域，覆盖零售、食品、互联网等多行业，提供从风险评估、整改落地到合规体系建设的一站式法律服务，助力企业构建安全合规的数据保护体系。</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">主要服务行业及部分客户</h2>
+    <div class="indgrid">
+      <div class="ind"><h4>批发零售</h4><p>深耕食品流通与零售领域，提供供应链合规、品牌保护及连锁经营法律支持，助力企业构建稳健的商业运营体系。</p></div>
+      <div class="ind"><h4>生产制造</h4><p>覆盖汽车零部件、化工等核心制造领域，提供生产合规、知识产权布局及劳资关系优化等全流程法律服务。</p></div>
+      <div class="ind"><h4>房地产建筑</h4><p>专注于地产开发、工程建设及装饰装修领域，提供项目并购、合同管理及工程纠纷解决等专业法律保障。</p></div>
+      <div class="ind"><h4>金融基金</h4><p>聚焦融资租赁与私募基金领域，提供投融资架构设计、合规审查及风险防控等高端法律服务。</p></div>
+    </div>
+    <div class="clients">
+      <h4>部分合作客户：</h4>
+      <div class="client"><div class="cn">日本化药 (Nippon Kayaku)</div><div class="cd">全球知名综合性化工企业</div></div>
+      <div class="client"><div class="cn">TRACTAFRIC EQUIPMENT CORPORATION</div><div class="cd">面向非洲的工程机械与车辆供应商</div></div>
+      <div class="client"><div class="cn">日本波路梦（BOURBON）</div><div class="cd">日式点心百年老字号</div></div>
+      <p class="cend">持续服务更多行业标杆，覆盖跨国集团、上市公司及行业领军企业，以专业赢得信赖。</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">我的联系方式</h2>
+    <div class="contact">
+      <div class="ci"><div class="l">手机号码</div><div class="v">+86 186 1620 7656</div></div>
+      <div class="ci"><div class="l">电子邮箱</div><div class="v">hujian@bhslaw.cn</div></div>
+    </div>
+    <div class="addr">办公地址：上海市黄浦区吉安路111号 太平洋新天地T1栋19楼</div>
+    <p class="cta">期待为您提供专业、高效的法律服务，随时欢迎您的咨询。</p>
+  </section>
+
+  <div class="thanks">
+    <div class="big">THANKS</div>
+    <div class="sub">期待与您携手共进，共创价值</div>
+  </div>
+</section>
+
+<!-- ===================== English ===================== -->
+<section class="pane" data-l="en">
+  <div class="hero">
+    <div class="hero-txt">
+    <div class="name">Profile of Attorney Hu Jian</div>
+    <div class="role">Data Compliance Specialist</div>
+    <div class="firm">BOHE&amp;HANSEN Law Firm (BHS) · Shanghai</div>
+    <div class="tag"><span>Corporate Legal Affairs</span><span>Labor Compliance</span><span>Data Security</span></div>
+    <button type="button" class="hj-hero-cta" data-open-consult>Contact Now</button>
+    </div>
+    <img class="hero-photo" src="hujian-photo.jpg" alt="Attorney Hu Jian">
+  </div>
+
+  <section class="block">
+    <h2 class="sec">About Attorney Hu Jian</h2>
+    <p class="lead">With twenty years of dedicated practice in the legal field, Attorney Hu Jian combines a solid foundation in law with a forward-looking technological perspective. He is committed to providing clients with pragmatic and efficient legal solutions, and has accumulated extensive hands-on experience in corporate compliance, commercial dispute resolution, and foreign-related legal services.</p>
+    <div class="cards">
+      <div class="card"><h4>Committee Credentials</h4><p>He currently serves as a member of the Real Estate and Labor &amp; Personnel Committees of BOHE&amp;HANSEN Law Firm, actively participating in industry research with a profound theoretical foundation.</p></div>
+      <div class="card"><h4>20 Years of Practice</h4><p>Focusing on legal services for Japanese enterprises, labor compliance, contract review, and commercial dispute resolution, with rich litigation and non-litigation experience.</p></div>
+      <div class="card"><h4>Data Compliance Expert</h4><p>Deeply engaged in cybersecurity, data security, and personal information protection, with knowledge of network architecture and data systems, safeguarding digital transformation.</p></div>
+      <div class="card"><h4>Bilingual Services</h4><p>Fluent in Japanese (business level) and proficient in English, accurately meeting foreign-related legal needs and providing seamless cross-language services for Chinese and foreign enterprises.</p></div>
+    </div>
+    <p class="lead" style="margin-top:14px;">"Professional, rigorous, and efficient" — committed to providing comprehensive legal support and helping enterprises develop steadily.</p>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">Practice Structure</h2>
+    <div class="ratio">
+      <div class="box a"><div class="bt">Non-litigation</div><div class="bd">Focusing on preventive legal affairs such as corporate counsel, compliance system building, commercial negotiation, and risk control, building a solid legal barrier for enterprise development.</div></div>
+      <div class="box b"><div class="bt">Litigation</div><div class="bd">Focusing on civil and commercial litigation, arbitration representation, and complex dispute resolution, efficiently safeguarding legitimate rights with solid expertise and courtroom experience.</div></div>
+    </div>
+    <p class="lead">Guided by the philosophy "prevention first, remedy second," building a comprehensive, multi-level legal service system to provide one-stop solutions.</p>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">Non-litigation Practice Areas</h2>
+    <div class="numlist">
+      <div class="item"><span class="no">01</span><h4>Corporate Retainer Counsel</h4><p>Covering corporate legal affairs, labor and personnel management, contract review, negotiation support, and daily legal consultations.</p></div>
+      <div class="item"><span class="no">02</span><h4>Specialized Corporate Services</h4><p>Corporate compliance systems, investment &amp; M&amp;A, equity structure design, and corporate governance optimization.</p></div>
+      <div class="item"><span class="no">03</span><h4>Compliance Specialization</h4><p>Data security compliance, cybersecurity review, personal information protection compliance, and privacy policy systems.</p></div>
+      <div class="item"><span class="no">04</span><h4>Intellectual Property</h4><p>Copyright protection, domain-name dispute resolution, trademark registration, and rights enforcement.</p></div>
+      <div class="item"><span class="no">05</span><h4>Comprehensive &amp; Dispute Resolution</h4><p>Commercial due diligence, professional legal translation (Chinese-English), commercial negotiation, and non-litigation mediation.</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">Litigation Practice Areas</h2>
+    <div class="numlist">
+      <div class="item"><span class="no">01</span><h4>Processing &amp; Labor</h4><p>Processing contracts disputes, as well as labor arbitration, work-injury compensation, and contract termination.</p></div>
+      <div class="item"><span class="no">02</span><h4>Real Estate &amp; Construction</h4><p>Property sale/lease, property disputes, construction contracts, payment settlement, and quality disputes.</p></div>
+      <div class="item"><span class="no">03</span><h4>Contracts &amp; Debts</h4><p>Breach of civil/commercial contracts, debt recovery, private lending, and guaranty liability.</p></div>
+      <div class="item"><span class="no">04</span><h4>IP &amp; Torts</h4><p>Trademark, patent, and copyright infringement litigation, trade secret protection, and unfair competition.</p></div>
+      <div class="item"><span class="no">05</span><h4>Shareholder &amp; Investment Rights</h4><p>Capital contribution, profit distribution, equity transfer, governance, and shareholder interest infringement.</p></div>
+      <div class="item"><span class="no">06</span><h4>Enforcement &amp; Bankruptcy</h4><p>Enforcement of judgments, corporate bankruptcy liquidation, reorganization, and creditor's declaration.</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">Data Security, Cybersecurity &amp; Personal Information Protection Compliance</h2>
+    <div class="numlist">
+      <div class="item"><span class="no">01</span><h4>Compliance Audit</h4><p>Comprehensive audits on cybersecurity, data security, and personal information protection; identifying risks and delivering remediation reports.</p></div>
+      <div class="item"><span class="no">02</span><h4>Compliance System Building</h4><p>End-to-end cybersecurity and data compliance management systems, policies, emergency plans, and accountability.</p></div>
+      <div class="item"><span class="no">03</span><h4>PI Protection Governance</h4><p>APP privacy remediation, platform data governance, internal PI control, and cross-border transfer assessments.</p></div>
+      <div class="item"><span class="no">04</span><h4>Dispute Resolution &amp; Risk</h4><p>Civil infringement, administrative penalty response, litigation, and compliance defense for PI protection.</p></div>
+      <div class="item"><span class="no">05</span><h4>Compliance Empowerment</h4><p>Customized training, policy interpretation, industry schemes, and ongoing compliance consulting.</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">Scope of Data-related Services</h2>
+    <ul class="scope">
+      <li><b>Legal Foundation &amp; Standards</b>: Aligned with the Cybersecurity Law, Data Security Law, and PIPL, referencing GB/T 35273 and GB/T 41391 to build a dual legal-technical framework.</li>
+      <li><b>Key-scenario Compliance</b>: Customized remediation for minors' protection, App collection, and cross-border transfer, covering policy-to-execution.</li>
+      <li><b>Judicial &amp; Enforcement Support</b>: Assisting with data-related investigations and inspections via legal guidance, evidence organization, and strategy.</li>
+      <li><b>Refined Data Asset Management</b>: Scientific classification and grading, clarifying protection levels across the full data lifecycle.</li>
+      <li><b>Comprehensive Compliance System</b>: Organization, policies, processes, and audit woven into daily operations.</li>
+      <li><b>Risk Assessment &amp; Audit</b>: PIA to identify privacy risks, periodic audits, and prompt remediation.</li>
+      <li><b>Training &amp; Awareness</b>: Tiered training for management and staff to embed compliance effectively.</li>
+      <li><b>Dynamic Update Mechanism</b>: Continuously tracking regulatory changes to keep strategies current.</li>
+    </ul>
+  </section>
+
+  <section class="block cases">
+    <h2 class="sec">Selected Data Compliance Cases</h2>
+    <div class="case">
+      <h4>01 Platform Compliance — Snack Retailer</h4>
+      <ul>
+        <li>In-depth compliance assessment; precise identification of gaps and pain points</li>
+        <li>Full review of operations; mapping risks in personal information processing</li>
+        <li>Targeted remediation; optimizing privacy policies and notice-consent</li>
+        <li>Building a complete PI protection compliance system and long-term mechanism</li>
+      </ul>
+    </div>
+    <div class="case">
+      <h4>02 Employee Data Protection &amp; Cross-border Filing — Enterprise</h4>
+      <ul>
+        <li>Lifecycle compliance screening and remediation for employee data</li>
+        <li>Assistance with data export impact assessment and professional report</li>
+        <li>Drafting and signing cross-border transfer compliance contracts</li>
+        <li>Establishing export compliance system and completing regulatory filing</li>
+      </ul>
+    </div>
+    <div class="case">
+      <h4>03 Full-process APP Governance — Platform Enterprise</h4>
+      <ul>
+        <li>Special compliance assessment and remediation of APP data collection</li>
+        <li>PIA reports to prevent compliance risks</li>
+        <li>Optimizing APP privacy policy and user agreement for legality</li>
+        <li>Assisting regulatory inspections and acceptance of remediation</li>
+      </ul>
+      <p class="foot">Deeply engaged in data compliance across retail, food, and internet; one-stop legal services from risk assessment to system building.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">Industries &amp; Selected Clients</h2>
+    <div class="indgrid">
+      <div class="ind"><h4>Wholesale &amp; Retail</h4><p>Food distribution and retail; supply-chain compliance, brand protection, and franchise support.</p></div>
+      <div class="ind"><h4>Manufacturing</h4><p>Auto parts and chemicals; production compliance, IP layout, and labor-relations optimization.</p></div>
+      <div class="ind"><h4>Real Estate &amp; Construction</h4><p>Development, construction, and fit-out; project M&amp;A, contract management, and dispute resolution.</p></div>
+      <div class="ind"><h4>Finance &amp; Funds</h4><p>Financial leasing and private equity; investment structuring, compliance review, and risk control.</p></div>
+    </div>
+    <div class="clients">
+      <h4>Selected clients:</h4>
+      <div class="client"><div class="cn">Nippon Kayaku</div><div class="cd">Globally renowned comprehensive chemical enterprise</div></div>
+      <div class="client"><div class="cn">TRACTAFRIC EQUIPMENT CORPORATION</div><div class="cd">Construction machinery &amp; vehicle supplier covering Africa</div></div>
+      <div class="client"><div class="cn">Bourbon (Japan)</div><div class="cd">Century-old Japanese confectionery brand</div></div>
+      <p class="cend">Continuously serving more industry benchmarks — multinational groups, listed companies, and leaders — earning trust through professionalism.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">Contact</h2>
+    <div class="contact">
+      <div class="ci"><div class="l">Mobile</div><div class="v">+86 186 1620 7656</div></div>
+      <div class="ci"><div class="l">Email</div><div class="v">hujian@bhslaw.cn</div></div>
+    </div>
+    <div class="addr">Office: 19th Floor, Tower T1, Pacific Xintiandi, 111 Ji'an Road, Huangpu District, Shanghai</div>
+    <p class="cta">Looking forward to providing you with professional and efficient legal services; inquiries are always welcome.</p>
+  </section>
+
+  <div class="thanks">
+    <div class="big">THANKS</div>
+    <div class="sub">Thank you for your attention. We look forward to advancing together and creating value with you.</div>
+  </div>
+</section>
+
+<!-- ===================== 日本語 ===================== -->
+<section class="pane active" data-l="ja">
+  <div class="hero">
+    <div class="hero-txt">
+    <div class="name">胡鍵（フジェン）弁護士 プロフィール</div>
+    <div class="role">データコンプライアンス専門弁護士</div>
+    <div class="firm">上海博和漢商法律事務所（BHS）</div>
+    <div class="tag"><span>企業法務</span><span>労働コンプライアンス</span><span>データセキュリティ</span></div>
+    <button type="button" class="hj-hero-cta" data-open-consult>お問い合わせ</button>
+    </div>
+    <img class="hero-photo" src="hujian-photo.jpg" alt="胡鍵弁護士">
+  </div>
+
+  <section class="block">
+    <h2 class="sec">胡鍵弁護士のご紹介</h2>
+    <p class="lead">法律分野で20年にわたり研鑽を積み、確かな専門性と最先端の技術的な視点を併せ持っています。依頼者に対し実践的かつ効率的な法的解決策を提供することに尽力し、企業コンプライアンス、商事紛争解決、渉外法務の分野で豊富な実務経験を積んできました。</p>
+    <div class="cards">
+      <div class="card"><h4>専門委員の資格</h4><p>現在、上海博和漢商法律事務所の不動産および労働人事専門委員会の委員を務め、業界の研究会や議論にも積極的に関わり、専門分野における理論的な基盤を備えています。</p></div>
+      <div class="card"><h4>20年の実務実績</h4><p>日系企業への法務サービス、労働人事コンプライアンス、契約審査、商事紛争解決に注力し、訴訟・非訟務の双方で豊富な実務経験を有します。</p></div>
+      <div class="card"><h4>データコンプライアンスの専門家</h4><p>ネットワークセキュリティ、データセキュリティ、個人情報保護の分野に深く取り組み、ネットワークアーキテクチャおよびデータシステムの知識も併せ持ち、デジタル化の推進を支援します。</p></div>
+      <div class="card"><h4>二言語での対応力</h4><p>日本語（ビジネスレベルで流暢）に精通し、英語も不自由なく使いこなし、渉外法務のニーズに的確に対応し、日中企業にシームレスな多言語法務サービスを提供します。</p></div>
+    </div>
+    <p class="lead" style="margin-top:14px;">「専門性・緻密さ・迅速さ」—— 依頼者に総合的な法的支援を提供し、企業の安定成長を後押しします。</p>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">業務構成</h2>
+    <div class="ratio">
+      <div class="box a"><div class="bt">非訟業務</div><div class="bd">企業法務顧問、コンプライアンス体制構築、商事交渉、リスク管理などの予防的法的業務に深く取り組み、企業発展を支える法的な備えを整えます。</div></div>
+      <div class="box b"><div class="bt">争訟業務</div><div class="bd">民事・商事訴訟、仲裁における代理、複雑な紛争解決に注力し、確固たる法的基礎と豊富な法廷経験で当事者の正当な権益を効率的に守ります。</div></div>
+    </div>
+    <p class="lead">「予防を主とし、救済を従とする」という理念のもと、総合的かつ多層的な法的サービス体制を構築し、ワンストップの解決策を提供します。</p>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">非訟業務の範囲</h2>
+    <div class="numlist">
+      <div class="item"><span class="no">01</span><h4>企業顧問</h4><p>企業法務、労働人事管理、各種契約審査、商談支援、日常の法的相談を含みます。</p></div>
+      <div class="item"><span class="no">02</span><h4>企業向け特別法務サービス</h4><p>企業コンプライアンス体制構築、投資・融資・M&amp;A、出資持分の設計、コーポレート・ガバナンスの強化を提供します。</p></div>
+      <div class="item"><span class="no">03</span><h4>コンプライアンス特化サービス</h4><p>データセキュリティ・コンプライアンス、ネットワークセキュリティ審査、個人情報保護、プライバシーポリシー体制構築に注力します。</p></div>
+      <div class="item"><span class="no">04</span><h4>知的財産特化</h4><p>著作権保護、ドメイン名紛争解決、商標登録、権利保護など総合的な知的財産サービスを提供します。</p></div>
+      <div class="item"><span class="no">05</span><h4>総合法務サービスと紛争解決</h4><p>事業デューデリジェンス、専門的法務翻訳（日中・中日）、商事交渉、各種民事・商事紛争の非訟調停を提供します。</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">争訟業務の範囲</h2>
+    <div class="numlist">
+      <div class="item"><span class="no">01</span><h4>委託加工・労働人事</h4><p>加工請負契約紛争のほか、労働仲裁、労災補償、労働契約解除などの労働紛争を専門に扱います。</p></div>
+      <div class="item"><span class="no">02</span><h4>不動産と建設工事</h4><p>不動産売買・賃貸、管理組合紛争、建設工事請負契約、工事代金決済、品質紛争を含みます。</p></div>
+      <div class="item"><span class="no">03</span><h4>契約・債権債務</h4><p>各種民事・商事契約違反、未払金回収、民間貸付、保証責任認定などの債権紛争を解決します。</p></div>
+      <div class="item"><span class="no">04</span><h4>知的財産と不法行為</h4><p>商標・特許・著作権の侵害訴訟、営業秘密保護、不正競争などの法的紛争を扱います。</p></div>
+      <div class="item"><span class="no">05</span><h4>株主・投資権益</h4><p>株主出資、利益配分、株式譲渡、コーポレート・ガバナンス、株主利益の侵害に基づく責任紛争を解決します。</p></div>
+      <div class="item"><span class="no">06</span><h4>強制執行と破産清算</h4><p>確定判決の強制執行代理、企業破産清算、会社更生、債権届出などの法務を代理します。</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">データセキュリティ・ネットワークセキュリティ・個人情報保護コンプライアンス業務</h2>
+    <div class="numlist">
+      <div class="item"><span class="no">01</span><h4>コンプライアンス監査サービス</h4><p>ネットワークセキュリティ、データセキュリティ、個人情報保護に関する総合監査を実施し、リスクを特定し是正勧告と評価報告書を提出します。</p></div>
+      <div class="item"><span class="no">02</span><h4>コンプライアンス管理体制の構築</h4><p>企業のエンドツーエンドのネットワーク・データコンプライアンス体制の構築を支援し、規程・基準・緊急計画を策定し組織と責任を整備します。</p></div>
+      <div class="item"><span class="no">03</span><h4>個人情報保護の総合的ガバナンス</h4><p>アプリのプライバシー是正、プラットフォームのデータガバナンス、社内個人情報管理、クロスボーダー移転評価を網羅し規制当局の要求に適合させます。</p></div>
+      <div class="item"><span class="no">04</span><h4>紛争解決とリスク対応</h4><p>個人情報保護に関わる民事不法行為、行政処分への対応、訴訟とコンプライアンス抗弁を処理し企業の権利を守ります。</p></div>
+      <div class="item"><span class="no">05</span><h4>総合コンプライアンス支援</h4><p>カスタマイズされた研修、政策解説、業界コンプライアンス案の設計、継続的なご相談を提供し、長期的な経営を支援します。</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">データ関連業務のサービス範囲</h2>
+    <ul class="scope">
+      <li><b>法的基盤と標準への準拠</b>：『ネットワークセキュリティ法』『データセキュリティ法』『個人情報保護法』に厳格に準拠し、GB/T 35273、GB/T 41391などの国家標準を参照し法的・技術的二重枠組みを構築します。</li>
+      <li><b>重点シナリオ別コンプライアンス</b>：未成年者保護、アプリ収集規範、個人情報の国外移転などの頻出する場面に対し政策から実行までの是正案を提供します。</li>
+      <li><b>司法・法執行対応支援</b>：データ関連の司法調査や行政検査への対応を支援し、指針・証拠整理・戦略でリスクを低減します。</li>
+      <li><b>データ資産の精緻な管理</b>：科学的な分類・格付制度を構築し重要度と保護レベルを明確化し全ライフサイクルのリスクを管理します。</li>
+      <li><b>あらゆる側面からのコンプライアンス体制構築</b>：組織・制度・プロセス・監査を網羅する体制を構築し日常運営に組み込みます。</li>
+      <li><b>リスク評価とコンプライアンス監査</b>：個人情報保護影響評価（PIA）でリスクを特定し定期監査で脆弱性を是正します。</li>
+      <li><b>コンプライアンス研修と意識向上</b>：経営層と実務層をカバーする階層別研修で意識を高め要件を定着させます。</li>
+      <li><b>動的コンプライアンス更新メカニズム</b>：法規・政策の変化を継続追跡し戦略と体制を適時調整します。</li>
+    </ul>
+  </section>
+
+  <section class="block cases">
+    <h2 class="sec">データコンプライアンスの主な実績事例</h2>
+    <div class="case">
+      <h4>01 菓子小売企業のプラットフォーム事業コンプライアンス</h4>
+      <ul>
+        <li>事業コンプライアンス上のニーズを詳細に評価し、ギャップと課題を特定</li>
+        <li>事業の現状を包括的に整理し個人情報取扱いの潜在リスクを洗い出し</li>
+        <li>個別の是正案を策定しプライバシーポリシーや同意取得を推進</li>
+        <li>個人情報保護コンプライアンス管理体制の整備と長期的な仕組みの構築</li>
+      </ul>
+    </div>
+    <div class="case">
+      <h4>02 企業の従業員情報保護と国外移転届出</h4>
+      <ul>
+        <li>従業員の個人情報ライフサイクル全体のリスク洗い出しと是正を完了</li>
+        <li>データ国外移転の影響評価を支援し専門的な評価報告書を作成</li>
+        <li>クロスボーダーデータ移転コンプライアンス契約を起草・締結し責任を明確化</li>
+        <li>データ国外移転コンプライアンス管理制度を構築し監督官庁への届出を完了</li>
+      </ul>
+    </div>
+    <div class="case">
+      <h4>03 プラットフォーム企業アプリの全工程コンプライアンス・ガバナンス</h4>
+      <ul>
+        <li>アプリの個人情報収集・利用のコンプライアンス特別評価と是正を実施</li>
+        <li>個人情報セキュリティ影響評価（PIA）報告書を作成しリスクを防止</li>
+        <li>アプリのプライバシーポリシーと利用規約を最適化・改訂し合法性を確保</li>
+        <li>監督官庁のコンプライアンス検査への対応を支援し、検査の通過を確実にします</li>
+      </ul>
+      <p class="foot">データコンプライアンス分野に深く取り組み小売・食品・インターネットなど多業界をカバーし、リスク評価から是正・体制構築までワンストップ法務サービスを提供します。</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">主なサービス業界と一部のクライアント</h2>
+    <div class="indgrid">
+      <div class="ind"><h4>卸売・小売</h4><p>食品流通・小売分野に深く取り組みサプライチェーン・コンプライアンス、ブランド保護、チェーン展開の法務支援を提供します。</p></div>
+      <div class="ind"><h4>製造業</h4><p>自動車部品、化学など中核製造分野をカバーし生産コンプライアンス、知的財産の戦略的配置、労使関係最適化を支援します。</p></div>
+      <div class="ind"><h4>不動産・建設</h4><p>不動産開発、建設工事、内装工事に焦点を当てプロジェクトM&amp;A、契約管理、工事紛争解決を保障します。</p></div>
+      <div class="ind"><h4>金融・ファンド</h4><p>ファイナンス・リースとプライベート・エクイティ・ファンドに焦点を当て投資・融資スキームの設計、コンプライアンス審査、リスク管理を提供します。</p></div>
+    </div>
+    <div class="clients">
+      <h4>主な取引先：</h4>
+      <div class="client"><div class="cn">日本化薬（Nippon Kayaku）</div><div class="cd">世界に名だたる総合化学企業</div></div>
+      <div class="client"><div class="cn">TRACTAFRIC EQUIPMENT CORPORATION</div><div class="cd">アフリカ向け建機・車両サプライヤー</div></div>
+      <div class="client"><div class="cn">ブルボン（Bourbon）</div><div class="cd">100年の歴史を持つ菓子メーカー</div></div>
+      <p class="cend">より多くの業界リーダーに継続的にサービス提供し、多国籍グループ、上場企業、業界トップ企業をカバーし専門性で信頼を勝ち得ています。</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">連絡先</h2>
+    <div class="contact">
+      <div class="ci"><div class="l">携帯電話</div><div class="v">+86 186 1620 7656</div></div>
+      <div class="ci"><div class="l">メール</div><div class="v">hujian@bhslaw.cn</div></div>
+    </div>
+    <div class="addr">所在地：上海市黄浦区吉安路111号 太平洋新天地T1棟19階</div>
+    <p class="cta">専門的で効率的な法務サービスを提供いたします。お気軽にお問い合わせください。</p>
+  </section>
+
+  <div class="thanks">
+    <div class="big">THANKS</div>
+    <div class="sub">共に歩み、価値を創造してまいりたいと存じます。</div>
+  </div>
+</section>
+
+</div>
+
+<section id="consult" class="consult-sec">
+  <div class="consult-card">
+    <h2 class="consult-title" id="f-title">联系咨询</h2>
+    <p class="consult-desc" id="f-desc">如有数据合规、跨境传输、企业法务等法律服务需求，欢迎通过电话、邮件或微信与胡键律师联系。</p>
+    <div class="consult-direct">
+      欢迎通过电话、邮件或微信联系咨询：<a href="tel:+8618616207656">+86 186 1620 7656</a> · <a href="mailto:hujian@bhslaw.cn">hujian@bhslaw.cn</a> · 上海市黄浦区吉安路111号 太平洋新天地T1栋19楼
+    </div>
+    <p class="consult-privacy">本页为静态信息展示，不设置在线表单，也不会收集或存储您提交的任何个人信息。您通过电话、邮件或微信主动提供的信息，将按 <a href="privacy.html" target="_blank" rel="noopener" style="color:var(--navy);font-weight:600;">隐私政策</a> 处理。</p>
+  </div>
+</section>
+
+<footer class="footnote">
+  <div>本页面提供简体中文、English、日本語 共 3 个语种版本。各语种表述如有歧义，以简体中文版本为准。</div>
+  <div style="margin-top:8px;">
+    <a href="laws.html" style="color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(23,51,42,.25);">全部业务相关法律法规</a>
+    <span style="margin:0 8px;color:#c3ccc5;">|</span>
+    <a href="dcp.html" style="color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(23,51,42,.25);">常用数据合规法律法规索引</a>
+    <span style="margin:0 8px;color:#c3ccc5;">|</span>
+    <a href="standards.html" style="color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(23,51,42,.25);">常用数据合规国家标准索引</a>
+    <span style="margin:0 8px;color:#c3ccc5;">|</span>
+    <a href="compliance-news.html" style="color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(23,51,42,.25);">网信动态</a>
+    <span style="margin:0 8px;color:#c3ccc5;">|</span>
+    <a href="ai-compliance-news.html" style="color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(23,51,42,.25);">行业新闻观察</a>
+  </div>
+  <div style="margin-top:6px;">
+    <a href="privacy.html" style="color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(23,51,42,.25);">隐私政策 · 个人信息处理告知</a>
+    <span style="margin:0 8px;color:#c3ccc5;">|</span>
+    <a href="privacy.html" style="color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(23,51,42,.25);">プライバシーポリシー</a>
+  </div>
+</footer>
+
+<script nonce="17dd9fe9ea433108d2e6df376793b788f529f855e53fa6d5">
+  try { localStorage.removeItem('hj-lang'); } catch (e) {}
+</script>
+<script src="consult-widget.js?v=3"></script>
+<script nonce="17dd9fe9ea433108d2e6df376793b788f529f855e53fa6d5">
+  const btns = document.querySelectorAll('#langs button');
+  const panes = document.querySelectorAll('.pane');
+  const PAGE_I18N = {
+    zh: {
+      title:'联系咨询', desc:'如有数据合规、跨境传输、企业法务等法律服务需求，欢迎通过电话、邮件或微信与胡键律师联系。'
+    },
+    en: {
+      title:'Contact', desc:'For legal matters regarding data compliance, cross-border transfers or corporate affairs, please contact Attorney Hu Jian by phone, email or WeChat.'
+    },
+    ja: {
+      title:'お問い合わせ・ご相談', desc:'データコンプライアンス、越境移転、企業法務に関するご相談は、お電話・メール・WeChatにて胡鍵弁護士までご連絡ください。'
+    }
+  };
+  function applyLang(l, persist) {
+    const t = PAGE_I18N[l] || PAGE_I18N.ja;
+    btns.forEach(x=>x.classList.toggle('active', x.dataset.l===l));
+    panes.forEach(p=>p.classList.toggle('active', p.dataset.l===l));
+    document.documentElement.lang = (l==='zh')?'zh-CN':(l==='en')?'en':'ja';
+    document.getElementById('f-title').textContent = t.title;
+    document.getElementById('f-desc').textContent = t.desc;
+    if (persist) {
+      document.dispatchEvent(new CustomEvent('hjlangchange', { detail: { lang: l } }));
+    }
+  }
+  // 首页始终以日文打开，不读取也不写入浏览器语言记忆
+  let initial = 'ja';
+  if (!PAGE_I18N[initial]) initial = 'ja';
+  applyLang(initial, false);
+  btns.forEach(b=>{
+    b.addEventListener('click',()=>{
+      applyLang(b.dataset.l, true);
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+
+</script>
 </body>
 </html>

@@ -609,7 +609,15 @@
 </footer>
 
 <script nonce="17dd9fe9ea433108d2e6df376793b788f529f855e53fa6d5">
-  try { localStorage.removeItem('hj-lang'); } catch (e) {}
+  // 支持 ?lang=zh|en|ja 直达指定语言；无参数则强制日文，不保留浏览器记忆
+  try {
+    var q = new URLSearchParams(window.location.search).get('lang');
+    if (q === 'zh' || q === 'en' || q === 'ja') {
+      localStorage.setItem('hj-lang', q);
+    } else {
+      localStorage.removeItem('hj-lang');
+    }
+  } catch (e) {}
 </script>
 <script src="consult-widget.js?v=3"></script>
 <script nonce="17dd9fe9ea433108d2e6df376793b788f529f855e53fa6d5">
@@ -637,10 +645,16 @@
       document.dispatchEvent(new CustomEvent('hjlangchange', { detail: { lang: l } }));
     }
   }
-  // 首页始终以日文打开，不读取也不写入浏览器语言记忆
+  // 默认日文；如 URL 带 ?lang=zh|en|ja 则按参数打开（英文客户可直接分享 ?lang=en）
   let initial = 'ja';
+  try {
+    const q = new URLSearchParams(window.location.search).get('lang');
+    if (q && PAGE_I18N[q]) initial = q;
+  } catch (e) {}
   if (!PAGE_I18N[initial]) initial = 'ja';
   applyLang(initial, false);
+  // 初始语言同步给浮窗组件，保证浮窗文案与页面一致
+  document.dispatchEvent(new CustomEvent('hjlangchange', { detail: { lang: initial } }));
   btns.forEach(b=>{
     b.addEventListener('click',()=>{
       applyLang(b.dataset.l, true);

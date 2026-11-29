@@ -51,14 +51,15 @@
     '<a href="mailto:hujian@bhslaw.cn" class="hj-form-link"></a>' +
     '</div>';
 
-  function apply() {
-    var t = LABELS[cur()] || LABELS.ja;
+  function apply(lang) {
+    var l = lang || cur();
+    var t = LABELS[l] || LABELS.ja;
     fabText.textContent = t.fab;
     fab.setAttribute('aria-label', t.fab);
     pop.querySelector('h3').textContent = t.title;
     pop.querySelector('.hj-sub').textContent = t.sub;
     pop.querySelector('.hj-form-link').textContent = t.form;
-    pop.querySelector('.hj-close').setAttribute('aria-label', cur() === 'ja' ? '閉じる' : (cur() === 'zh' ? '关闭' : 'Close'));
+    pop.querySelector('.hj-close').setAttribute('aria-label', l === 'ja' ? '閉じる' : (l === 'zh' ? '关闭' : 'Close'));
   }
   function open() {
     pop.classList.add('open');
@@ -83,7 +84,9 @@
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') close();
   });
-  document.addEventListener('hjlangchange', apply);
+  document.addEventListener('hjlangchange', function (e) {
+    apply(e && e.detail && e.detail.lang ? e.detail.lang : null);
+  });
   apply();
   document.body.appendChild(fab);
   document.body.appendChild(pop);

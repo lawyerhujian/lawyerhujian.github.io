@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私政策 · プライバシーポリシー｜胡键律师</title>
+<link rel="canonical" href="https://lawyerhujian.github.io/privacy.html">
+<meta property="og:url" content="https://lawyerhujian.github.io/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="alternate" hreflang="zh-CN" href="https://lawyerhujian.github.io/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://lawyerhujian.github.io/privacy.html">
+<meta name="robots" content="index,follow">
+<meta name="description" content="胡键律师个人网站隐私政策与个人信息处理告知（简体中文 / 日本語）">
+<link rel="stylesheet" href="consult-widget.css?v=3">
+<style>
+  :root{
+    --navy:#17332a; --navy2:#234a3b; --gold:#bf9f5f; --ink:#1e2a24;
+    --muted:#64736b; --line:#e1e7e2; --bg:#f5f7f4; --card:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:"Noto Sans CJK SC","Microsoft YaHei","Hiragino Sans","Yu Gothic","Malgun Gothic",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink); background:var(--bg); line-height:1.85; -webkit-font-smoothing:antialiased;
+    font-size:15px;
+  }
+  .topbar{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;box-shadow:0 2px 12px rgba(0,0,0,.15);}
+  .topbar-inner{max-width:900px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+  .brand{font-weight:700;font-size:15px;color:#fff;text-decoration:none;white-space:nowrap;}
+  .brand small{display:block;font-weight:400;color:var(--gold);font-size:11px;letter-spacing:1px;}
+  .langs{display:flex;gap:6px;margin-left:auto;}
+  .langs button{
+    background:rgba(255,255,255,.08);color:#dfe8e1;border:1px solid rgba(255,255,255,.18);
+    padding:6px 14px;border-radius:20px;font-size:13px;cursor:pointer;transition:.2s;
+  }
+  .langs button:hover{background:rgba(255,255,255,.2);}
+  .langs button.active{background:var(--gold);color:#1a1a1a;border-color:var(--gold);font-weight:700;}
+
+  .wrap{max-width:900px;margin:0 auto;padding:0 18px 60px;}
+  .head{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;
+    border-radius:0 0 18px 18px;padding:34px 32px;margin-bottom:24px;}
+  .head h1{font-size:26px;font-weight:800;letter-spacing:1px;}
+  .head .sub{color:var(--gold);font-size:13px;margin-top:8px;letter-spacing:1px;}
+  .head .meta{margin-top:14px;font-size:13px;color:#cfdad2;}
+
+  .pane{display:none;}
+  .pane.active{display:block;animation:fade .3s ease;}
+  @keyframes fade{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+
+  section.block{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:24px 28px;margin-bottom:16px;}
+  h2{font-size:17px;color:var(--navy);border-left:5px solid var(--gold);padding-left:12px;
+    margin-bottom:14px;font-weight:700;}
+  h3{font-size:15px;color:var(--navy2);margin:16px 0 6px;font-weight:700;}
+  p{margin-bottom:10px;color:#34413b;}
+  ul,ol{margin:6px 0 12px 22px;color:#34413b;}
+  li{margin-bottom:7px;}
+  li b{color:var(--navy2);}
+  .kv{display:grid;grid-template-columns:170px 1fr;gap:4px 14px;font-size:14px;margin:6px 0 10px;}
+  .kv dt{color:var(--muted);}
+  .kv dd{color:var(--ink);font-weight:600;word-break:break-all;}
+  .note{background:#fbf8f1;border-left:4px solid var(--gold);border-radius:0 8px 8px 0;
+    padding:12px 16px;font-size:14px;color:#5a4a2a;margin:12px 0;}
+  .note b{color:#8a6a24;}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 12px;}
+  th{background:#f2f5f0;text-align:left;padding:9px 12px;color:#44514a;font-weight:600;
+    border-bottom:1px solid var(--line);}
+  td{padding:9px 12px;border-bottom:1px solid #ecefeb;vertical-align:top;color:#34413b;}
+  tr:last-child td{border-bottom:none;}
+  code{background:#edf1eb;padding:1px 6px;border-radius:4px;font-size:13px;
+    font-family:ui-monospace,Consolas,monospace;color:var(--navy);}
+  a.inline{color:var(--navy);font-weight:600;border-bottom:1px solid rgba(23,51,42,.25);text-decoration:none;}
+  a.inline:hover{color:var(--gold);border-bottom-color:var(--gold);}
+  .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;}
+  .toc a{font-size:13px;color:var(--navy2);background:#f0f4ee;border:1px solid var(--line);
+    padding:5px 12px;border-radius:16px;text-decoration:none;transition:.2s;}
+  .toc a:hover{background:var(--navy);color:#fff;border-color:var(--navy);}
+  footer.footnote{max-width:900px;margin:0 auto;padding:18px;color:var(--muted);
+    font-size:12px;text-align:center;line-height:1.9;}
+  footer.footnote a{color:var(--navy);text-decoration:none;border-bottom:1px solid rgba(23,51,42,.25);}
+  @media(max-width:560px){
+    .head{padding:26px 20px;}
+    .head h1{font-size:21px;}
+    section.block{padding:20px 18px;}
+    .kv{grid-template-columns:1fr;gap:0 0;}
+    .kv dt{margin-top:8px;}
+  }
+  @media print{
+    body{background:#fff;}
+    .topbar,.langs{display:none !important;}
+    .pane{display:block !important;}
+    section.block{border:none;padding:0;margin-bottom:14px;page-break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">胡键律师 · 多语言简介<small>HU JIAN · MULTILINGUAL PROFILE</small></a>
+    <div class="langs" id="langs">
+      <button data-l="zh" class="active">中文</button>
+      <button data-l="ja">日本語</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="head">
+    <h1 id="pageTitle">隐私政策 · 个人信息处理告知</h1>
+    <div class="sub" id="pageSub">PRIVACY POLICY</div>
+    <div class="meta" id="pageMeta">生效日期：2026 年 11 月 5 日　|　最近更新：2026 年 11 月 18 日</div>
+  </div>
+
+  <!-- ===================== 简体中文 ===================== -->
+  <div class="pane active" data-l="zh">
+
+    <section class="block">
+      <h2>目录</h2>
+      <div class="toc">
+        <a href="#zh-1">一、引言</a>
+        <a href="#zh-2">二、处理者身份</a>
+        <a href="#zh-3">三、我们收集的信息</a>
+        <a href="#zh-4">四、处理目的与依据</a>
+        <a href="#zh-5">五、保存期限</a>
+        <a href="#zh-6">六、委托处理与共享</a>
+        <a href="#zh-7">七、数据出境</a>
+        <a href="#zh-8">八、Cookie</a>
+        <a href="#zh-9">九、您的权利</a>
+        <a href="#zh-10">十、未成年人</a>
+        <a href="#zh-11">十一、安全措施</a>
+        <a href="#zh-12">十二、政策更新</a>
+        <a href="#zh-13">十三、联系我们</a>
+      </div>
+    </section>
+
+    <section class="block" id="zh-1">
+      <h2>一、引言</h2>
+      <p>本页面（以下简称「本网站」）由胡键律师个人运营，为静态信息展示页面，用于展示执业信息、专业领域与联系方式，不设在线预约表单。</p>
+      <p>本政策依据《中华人民共和国个人信息保护法》《中华人民共和国数据安全法》《中华人民共和国网络安全法》及相关国家标准（GB/T 35273、GB/T 39335 等）制定，用以说明本网站如何处理您的个人信息，以及您对此享有的权利。</p>
+      <div class="note"><b>提示：</b>本网站不设在线表单。如您通过电话、邮件或微信主动咨询，请勿在沟通中提供身份证号、银行账户、生物识别、医疗健康、行踪轨迹等敏感个人信息，或与咨询无关的第三人个人信息。如案情确有必要，我们将在您另行作出<b>单独同意</b>后另行收集。</div>
+    </section>
+
+    <section class="block" id="zh-2">
+      <h2>二、个人信息处理者</h2>
+      <dl class="kv">
+        <dt>处理者</dt><dd>胡键律师</dd>
+        <dt>联系邮箱</dt><dd><a class="inline" href="mailto:hujian@bhslaw.cn">hujian@bhslaw.cn</a></dd>
+        <dt>联系电话</dt><dd><a class="inline" href="tel:+8618616207656">+86 186 1620 7656</a></dd>
+        <dt>联系地址</dt><dd>上海市黄浦区吉安路 111 号 太平洋新天地 T1 栋 19 楼</dd>
+        <dt>个人信息保护负责人</dt><dd>胡键律师（联系方式同上）</dd>
+      </dl>
+      <p>本网站不设独立的数据保护官（DPO）。涉及个人信息保护的任何请求，可通过上述任一方式提出。</p>
+    </section>
+
+    <section class="block" id="zh-3">
+      <h2>三、我们收集哪些个人信息</h2>
+
+      <h3>3.1 您主动提供的信息</h3>
+      <p><b>本网站为纯静态信息展示页面，不设在线表单，不会主动收集您在本页面填写或提交的任何个人信息。</b>如您通过本页面公布的电话、电子邮箱或微信主动与我们联系，您在沟通中自愿提供的姓名、联系方式与咨询事项，将按下列规则处理：</p>
+      <table>
+        <tr><th style="width:150px">信息项</th><th style="width:120px">是否必需</th><th>用途</th></tr>
+        <tr><td>姓名或称呼</td><td>视沟通需要</td><td>识别咨询人身份并用于后续沟通</td></tr>
+        <tr><td>联系方式（手机 / 邮箱 / 微信）</td><td>视沟通需要</td><td>回复咨询、安排会面</td></tr>
+        <tr><td>咨询事项</td><td>视沟通需要</td><td>了解法律需求、判断是否属于可承办范围</td></tr>
+      </table>
+      <p>上述信息由您在邮件、电话或微信中自行提供，我们仅在为答复咨询、订立或履行委托合同所必需的范围内处理。</p>
+
+      <h3>3.2 自动收集的信息</h3>
+      <p>本网站为静态页面，自身不设置任何数据采集程序。您访问时，网站托管平台与网络服务商可能按行业惯例自动记录以下技术信息：</p>
+      <ul>
+        <li>IP 地址、浏览器类型与版本、操作系统、设备标识（User-Agent）</li>
+        <li>访问时间、访问来源页面（Referer）、请求的页面地址</li>
+      </ul>
+      <p>上述信息由托管平台按其自身政策处理，主要用于保障服务稳定与安全；本所不主动读取、存储或使用该等信息，亦不用于识别您的真实身份或用户画像。</p>
+
+      <h3>3.3 我们不会收集的信息</h3>
+      <p>本网站不主动收集以下敏感个人信息：身份证件号码、生物识别信息、银行账户与支付信息、医疗健康信息、行踪轨迹、宗教信仰、性取向、犯罪记录，以及不满十四周岁未成年人的个人信息。</p>
+    </section>
+
+    <section class="block" id="zh-4">
+      <h2>四、处理目的与法律依据</h2>
+      <table>
+        <tr><th style="width:38%">处理目的</th><th>法律依据</th></tr>
+        <tr><td>回复您的咨询、安排会谈与后续沟通</td><td>《个人信息保护法》第 13 条第 1 款第 1 项（取得您的同意）、第 2 项（为订立、履行合同所必需）</td></tr>
+        <tr><td>利益冲突检索与律师执业规范要求的案件管理</td><td>《个人信息保护法》第 13 条第 1 款第 3 项（履行法定职责或义务所必需）、《律师法》相关规定</td></tr>
+        <tr><td>网站安全维护、故障排查与访问统计</td><td>《个人信息保护法》第 13 条第 1 款第 2 项；《网络安全法》第 21 条</td></tr>
+      </table>
+      <div class="note"><b>我们不会：</b>将您的信息用于自动化决策、广告推送、商业营销，或出售、出租给任何第三方。</div>
+    </section>
+
+    <section class="block" id="zh-5">
+      <h2>五、保存期限</h2>
+      <ul>
+        <li><b>咨询信息（未形成委托）：</b>自最后一次联系之日起 <b>3 年</b>，期满后删除或作匿名化处理。</li>
+        <li><b>已形成委托关系：</b>依《律师业务档案管理办法》归入案卷，保存期限不少于 <b>30 年</b>。</li>
+        <li><b>访问日志：</b>本网站自身不保存访问日志；托管平台按其自身政策处理相关技术记录。</li>
+      </ul>
+      <p>保存期限届满或处理目的已实现时，我们将删除或匿名化处理您的个人信息，法律法规另有规定的除外。</p>
+    </section>
+
+    <section class="block" id="zh-6">
+      <h2>六、委托处理与第三方共享</h2>
+      <p>本网站为静态信息展示页面，不使用表单，也不将数据接收或存储任务委托给任何第三方服务。我们未就本网站的运营委托第三方处理您的个人信息。</p>
+      <p>除下列情形外，我们不会向任何第三方提供您的个人信息：</p>
+      <ul>
+        <li>已取得您的<b>单独同意</b>；</li>
+        <li>依据法律法规、司法或行政机关的强制性要求；</li>
+        <li>为维护您或他人的重大合法权益且难以取得本人同意（如应对突发公共卫生事件、紧急情况下保护生命安全）。</li>
+      </ul>
+    </section>
+
+    <section class="block" id="zh-7">
+      <h2>七、个人信息出境</h2>
+      <p><b>本网站不收集个人信息，因而不产生个人信息出境。</b>本网站为静态信息展示页面，不设表单、不加载第三方统计或广告脚本，本所不会通过本网站向境外提供您的个人信息。</p>
+      <p>需要说明的是，本网站通过 GitHub Pages 托管，页面内容由托管平台在其服务网络中分发。由此产生的访问技术数据由托管平台按其自身政策处理，可能涉及跨境网络传输；该类数据不含您主动提供的咨询信息，且本所不读取、不存储、不使用该类数据。</p>
+      <div class="note"><b>合规提示：</b>如您通过电子邮件、电话或微信与本所联系，相关通信所使用的服务商可能有其自身的数据处理与跨境政策，请以相应服务商的条款为准。若日后本网站引入会收集个人信息的境外服务，本所将先行完成《个人信息保护法》第 38 条及《促进和规范数据跨境流动规定》所要求的合规程序，并更新本政策。</div>
+    </section>
+
+    <section class="block" id="zh-8">
+      <h2>八、Cookie 及同类技术</h2>
+      <table>
+        <tr><th style="width:130px">名称</th><th style="width:110px">类型</th><th>说明</th></tr>
+        <tr><td>（无）</td><td>—</td><td>本网站不向访问者下发任何 Cookie。</td></tr>
+      </table>
+      <p>本网站<b>不使用</b>广告 Cookie、第三方统计 Cookie 或跨站追踪技术，也不设置任何本地存储（localStorage）项目。</p>
+      <p>首页语言切换会记住您选择的语言偏好（存于浏览器 localStorage），该项仅记录语言代码（zh / en / ja），不涉及任何个人信息。您可通过浏览器设置清除该项，不影响页面使用。</p>
+      <p>您可通过浏览器设置拒绝或删除 Cookie，但可能影响页面正常显示。</p>
+    </section>
+
+    <section class="block" id="zh-9">
+      <h2>九、您的权利</h2>
+      <p>依据《个人信息保护法》第四章，您对自身个人信息享有以下权利：</p>
+      <ul>
+        <li><b>知情与决定权：</b>了解处理规则，并限制或拒绝处理；</li>
+        <li><b>查阅、复制权：</b>获取我们持有的您的个人信息副本；</li>
+        <li><b>更正、补充权：</b>要求更正不准确或不完整的信息；</li>
+        <li><b>删除权：</b>在处理目的已实现、您撤回同意、我们违法处理等情形下要求删除；</li>
+        <li><b>撤回同意权：</b>随时撤回此前的同意，撤回不影响撤回前已进行的处理；</li>
+        <li><b>可携带权：</b>请求将您的个人信息转移至您指定的其他处理者；</li>
+        <li><b>要求解释说明权：</b>要求我们对处理规则作出解释。</li>
+      </ul>
+      <p><b>行使方式：</b>发送邮件至 <a class="inline" href="mailto:hujian@bhslaw.cn">hujian@bhslaw.cn</a>，注明「个人信息权利请求」。为保障安全，我们可能核验您的身份。我们将在收到请求后 <b>15 个工作日</b>内答复。</p>
+      <p>如您认为我们的处理侵害了您的合法权益，可向网信、市场监管等监管部门投诉举报，或向人民法院提起诉讼。</p>
+    </section>
+
+    <section class="block" id="zh-10">
+      <h2>十、未成年人保护</h2>
+      <p>本网站的服务对象为具有完全民事行为能力的成年人，<b>不面向不满十四周岁的未成年人</b>。</p>
+      <p>若您为未满十四周岁的未成年人，请在父母或其他监护人陪同下使用本网站，并由监护人代为作出同意。我们一旦发现在未取得监护人同意的情况下收集了未成年人个人信息，将尽快删除。</p>
+    </section>
+
+    <section class="block" id="zh-11">
+      <h2>十一、安全措施</h2>
+      <ul>
+        <li><b>传输安全：</b>网站通过 HTTPS 加密传输，防止页面内容在传输过程中被窃听或篡改；</li>
+        <li><b>最小必要：</b>本网站不设表单、不收集个人信息，从源头降低数据泄露风险；您通过邮件、电话或微信提供的信息仅限胡键律师本人及授权助理为答复咨询之目的处理；</li>
+        <li><b>不设后台：</b>本网站为静态页面，不存在需要口令登录的管理后台，也不存储任何咨询数据库；</li>
+        <li><b>应急响应：</b>发生或可能发生个人信息泄露、篡改、丢失的，我们将立即采取补救措施，并按《个人信息保护法》第 57 条通知您与监管部门。</li>
+      </ul>
+    </section>
+
+    <section class="block" id="zh-12">
+      <h2>十二、本政策的更新</h2>
+      <p>因业务调整、法律法规变化或技术方案变更，我们可能更新本政策。更新后的政策将在本页面公布，并同步修改页首的「最近更新」日期。</p>
+      <p>如更新涉及处理目的、处理方式或个人信息种类的实质性变化，我们将以显著方式提示，并在必要时重新取得您的同意。</p>
+    </section>
+
+    <section class="block" id="zh-13">
+      <h2>十三、联系我们</h2>
+      <p>对本政策或个人信息处理有任何疑问、意见或请求，欢迎随时联系：</p>
+      <dl class="kv">
+        <dt>电子邮箱</dt><dd><a class="inline" href="mailto:hujian@bhslaw.cn">hujian@bhslaw.cn</a></dd>
+        <dt>联系电话</dt><dd><a class="inline" href="tel:+8618616207656">+86 186 1620 7656</a></dd>
+        <dt>通信地址</dt><dd>上海市黄浦区吉安路 111 号 太平洋新天地 T1 栋 19 楼</dd>
+      </dl>
+      <p style="margin-top:14px;color:var(--muted);font-size:13px;">本政策以简体中文版本为准。其他语种译本仅供参考，如有歧义，以简体中文版本为准。</p>
+    </section>
+
+  </div>
+
+  <!-- ===================== 日本語 ===================== -->
+  <div class="pane" data-l="ja">
+
+    <section class="block">
+      <h2>目次</h2>
+      <div class="toc">
+        <a href="#ja-1">1. はじめに</a>
+        <a href="#ja-2">2. 個人情報取扱事業者</a>
+        <a href="#ja-3">3. 取得する情報</a>
+        <a href="#ja-4">4. 利用目的と法的根拠</a>
+        <a href="#ja-5">5. 保存期間</a>
+        <a href="#ja-6">6. 委託・第三者提供</a>
+        <a href="#ja-7">7. 外国にある第三者への提供</a>
+        <a href="#ja-8">8. Cookie 等</a>
+        <a href="#ja-9">9. ご本人の権利</a>
+        <a href="#ja-10">10. 未成年者の個人情報</a>
+        <a href="#ja-11">11. 安全管理措置</a>
+        <a href="#ja-12">12. 本方針の変更</a>
+        <a href="#ja-13">13. お問い合わせ</a>
+      </div>
+    </section>
+
+    <section class="block" id="ja-1">
+      <h2>1. はじめに</h2>
+      <p>本ページ（以下「本サイト」）は、胡鍵（フジェン）弁護士が業務情報・専門分野・連絡先をご案内する静的な情報提供ページとして運営しており、オンラインの相談予約フォームは設けていません。</p>
+      <p>本方針は、中国の「個人情報保護法」「データセキュリティ法」「サイバーセキュリティ法」、および日本の「個人情報の保護に関する法律」（個人情報保護法）を踏まえ、本サイトにおける個人情報の取扱いと、ご本人の権利について説明するものです。</p>
+      <div class="note"><b>ご注意：</b>本サイトはオンラインの相談フォームを設けていません。お電話・メール・WeChat でご連絡いただく際は、身分証明書番号、銀行口座、生体認証情報、病歴、位置情報などの<b>要配慮個人情報</b>、または第三者に関する情報を記載しないでください。事案上必要な場合は、あらためて<b>個別の同意</b>をいただいたうえで取得します。</div>
+    </section>
+
+    <section class="block" id="ja-2">
+      <h2>2. 個人情報取扱事業者</h2>
+      <dl class="kv">
+        <dt>事業者名</dt><dd>胡鍵</dd>
+        <dt>メール</dt><dd><a class="inline" href="mailto:hujian@bhslaw.cn">hujian@bhslaw.cn</a></dd>
+        <dt>電話</dt><dd><a class="inline" href="tel:+8618616207656">+86 186 1620 7656</a></dd>
+        <dt>所在地</dt><dd>中国上海市黄浦区吉安路 111 号 太平洋新天地 T1 棟 19 階</dd>
+        <dt>個人情報保護責任者</dt><dd>胡鍵（連絡先は同上）</dd>
+      </dl>
+      <p>本方針は中国境内で運営される本サイトに適用されます。日本国内に居住される方からのご相談についても、本方針および日本の個人情報保護法の趣旨に沿って取り扱います。</p>
+    </section>
+
+    <section class="block" id="ja-3">
+      <h2>3. 取得する情報</h2>
+
+      <h3>3.1 ご本人が提供する情報</h3>
+      <p><b>本サイトは純粋な静的情報提供ページであり、フォームを設けていません。本ページ上でご入力・ご送信いただく個人情報は一切取得しません。</b>本ページ掲載の電話番号・メールアドレス・WeChat から当方にご連絡いただいた場合、その際にご自身の意思でご提供いただいたお名前・連絡先・ご相談内容は、以下の方針に従って取り扱います。</p>
+      <table>
+        <tr><th style="width:32%">項目</th><th style="width:18%">必須</th><th>用途</th></tr>
+        <tr><td>お名前・呼称</td><td>ご連絡に応じて</td><td>ご相談者の識別、ご連絡</td></tr>
+        <tr><td>連絡先（携帯・メール・WeChat）</td><td>ご連絡に応じて</td><td>ご返信、面談日程の調整</td></tr>
+        <tr><td>ご相談内容</td><td>ご連絡に応じて</td><td>法的課題の把握、受任可否の判断</td></tr>
+      </table>
+      <p>これらの情報はメール・電話・WeChat 上でご自身がご提供になるものであり、ご相談への返信および委任契約の締結・履行に必要な最小限の範囲でのみ取り扱います。</p>
+
+      <h3>3.2 自動的に取得する情報</h3>
+      <p>本サイトは静的ページであり、データ取得用のプログラムを自ら設置していません。アクセス時に、ホスティング事業者およびネットワーク事業者が業界慣行に従い以下の技術情報を記録する場合があります。</p>
+      <ul>
+        <li>IP アドレス、ブラウザの種類・バージョン、OS、端末情報（User-Agent）</li>
+        <li>アクセス日時、参照元ページ（Referer）、リクエストされた URL</li>
+      </ul>
+      <p>当該情報はホスティング事業者がその独自方針に従って処理するものであり、当方はこれを積極的に読み取り・保管・利用することはなく、個人の識別やプロファイリングにも使用しません。</p>
+
+      <h3>3.3 取得しない情報</h3>
+      <p>本サイトでは、以下を積極的に取得しません。身分証明書番号、生体認証情報、銀行口座・決済情報、病歴その他の要配慮個人情報、位置情報、信条・宗教、性的指向、犯罪歴、および 14 歳未満の子どもの個人情報。</p>
+    </section>
+
+    <section class="block" id="ja-4">
+      <h2>4. 利用目的と法的根拠</h2>
+      <table>
+        <tr><th style="width:40%">利用目的</th><th>法的根拠</th></tr>
+        <tr><td>ご相談への回答、面談日程の調整およびご連絡</td><td>中国個人情報保護法 第 13 条第 1 項第 1 号（同意）、同第 2 号（契約の締結・履行に必要な場合）／日本個人情報保護法 第 18 条（利用目的の特定・通知等）</td></tr>
+        <tr><td>利益相反の確認、弁護士業務規程に基づく事件管理</td><td>中国個人情報保護法 第 13 条第 1 項第 3 号（法令上の義務の履行）／弁護士法上の義務</td></tr>
+        <tr><td>サイトの安全管理、障害対応、アクセス統計</td><td>中国個人情報保護法 第 13 条第 1 項第 2 号／サイバーセキュリティ法 第 21 条</td></tr>
+      </table>
+      <div class="note"><b>行わないこと：</b>自動意思決定、広告配信、マーケティングへの利用、第三者への販売・貸与は一切行いません。</div>
+    </section>
+
+    <section class="block" id="ja-5">
+      <h2>5. 保存期間</h2>
+      <ul>
+        <li><b>ご相談情報（受任に至らなかった場合）：</b>最終のご連絡から <b>3 年間</b>。経過後は削除または匿名化します。</li>
+        <li><b>受任した場合：</b>中国の「弁護士業務文書管理弁法」に基づき事件記録として保管し、保存期間は <b>30 年以上</b>となります。</li>
+        <li><b>アクセスログ：</b>本サイト自身はアクセスログを保存しません。ホスティング事業者がその独自方針に従って技術記録を処理します。</li>
+      </ul>
+      <p>保存期間の経過または利用目的の達成後は、法令に別段の定めがある場合を除き、遅滞なく削除または匿名化します。</p>
+    </section>
+
+    <section class="block" id="ja-6">
+      <h2>6. 委託・第三者提供</h2>
+      <p>本サイトは静的情報提供ページであり、フォームを設けず、データの受信・保管をいかなる外部サービスにも委託していません。本サイトの運営に関し、個人情報の処理を第三者に委託している事項はありません。</p>
+      <p>次のいずれかに該当する場合を除き、ご本人の同意なく個人情報を第三者に提供することはありません。</p>
+      <ul>
+        <li>ご本人の<b>個別の同意</b>を得た場合</li>
+        <li>法令または司法・行政機関の強制的な要請に基づく場合</li>
+        <li>人の生命・身体・財産の保護のために必要であって、本人の同意を得ることが困難な場合</li>
+      </ul>
+    </section>
+
+    <section class="block" id="ja-7">
+      <h2>7. 外国にある第三者への提供</h2>
+      <p><b>本サイトは個人情報を取得しないため、個人情報の国外移転は生じません。</b>本サイトは静的情報提供ページであり、フォームも第三者アクセス解析・広告スクリプトも設けていないため、当方が本サイトを通じてご相談情報を海外の事業者に提供することはありません。</p>
+      <p>なお、本サイトは GitHub Pages にてホスティングされており、ページ内容は当該プラットフォームのネットワークを通じて配信されます。これに伴うアクセス技術データはホスティング事業者がその独自方針に従って処理するものであり、国境を越える通信が生じる可能性がありますが、当該データにはご自身がご提供になる相談情報は含まれず、当方はこれを読み取り・保管・利用しません。</p>
+      <div class="note"><b>ご注意：</b>メール・電話・WeChat でのご連絡に際しては、各通信事業者が独自のデータ取扱方針および越境移転に関する方針を有することがあります。詳細は各事業者の規約をご確認ください。今後、本サイトに個人情報を取得する海外サービスを導入する場合には、中国個人情報保護法第 38 条等に定める所定の手続を完了のうえ、本ポリシーを更新します。</div>
+    </section>
+
+    <section class="block" id="ja-8">
+      <h2>8. Cookie 等の取扱い</h2>
+      <table>
+        <tr><th style="width:26%">名称</th><th style="width:24%">種類</th><th>内容</th></tr>
+        <tr><td>（なし）</td><td>—</td><td>本サイトは訪問者に対していかなる Cookie も発行しません。</td></tr>
+      </table>
+      <p>本サイトでは、広告 Cookie、第三者アクセス解析 Cookie、クロスサイトトラッキングは<b>使用していません</b>。</p>
+      <p>本サイトでは、管理用のローカルストレージ（localStorage）項目は一切使用していません。</p>
+      <p>トップページの言語切替の際、選択言語をブラウザの localStorage に保存します（zh / en / ja の言語コードのみ）。この項目には個人情報は含まれません。ブラウザ設定から削除してもページの閲覧には影響しません。</p>
+      <p>ブラウザで Cookie やローカルストレージを無効にしている場合、言語設定が保持されなくなることがあります。</p>
+    </section>
+
+    <section class="block" id="ja-9">
+      <h2>9. ご本人の権利</h2>
+      <p>ご本人は、保有個人データに関し、次の権利を有します（日本個人情報保護法 第 28 条・第 32 条～第 35 条、中国個人情報保護法 第 4 章）。</p>
+      <ul>
+        <li><b>利用目的の通知・開示請求：</b>保有個人データの開示を求めることができます</li>
+        <li><b>訂正・追加・削除請求：</b>内容が事実でない場合等に訂正等を求めることができます</li>
+        <li><b>利用停止・消去請求：</b>利用目的の達成、同意の撤回、法令違反等の事情がある場合に請求できます</li>
+        <li><b>第三者提供の停止請求：</b>第三者提供に関する記録の開示、提供の停止を求めることができます</li>
+        <li><b>同意の撤回：</b>いつでも撤回できます。撤回前に実施した処理の適法性には影響しません</li>
+        <li><b>説明請求：</b>取扱いに関する説明を求めることができます</li>
+      </ul>
+      <p><b>お申出方法：</b><a class="inline" href="mailto:hujian@bhslaw.cn">hujian@bhslaw.cn</a> 宛に「個人情報に関する請求」とご記載のうえご連絡ください。ご本人確認をさせていただく場合があります。<b>15 営業日以内</b>に回答いたします。</p>
+      <p>なお、手数料はいただきません。処理に不服がある場合は、中国の監督機関への申立て、または日本の個人情報保護委員会への相談も可能です。</p>
+    </section>
+
+    <section class="block" id="ja-10">
+      <h2>10. 未成年者の個人情報</h2>
+      <p>本サイトは成人の方を対象としており、<b>14 歳未満の子どもの利用を想定していません</b>。</p>
+      <p>14 歳未満の方は、親権者その他の法定代理人の同意を得たうえでご利用ください。保護者の同意なく子どもの個人情報を取得したことが判明した場合は、速やかに削除します。</p>
+    </section>
+
+    <section class="block" id="ja-11">
+      <h2>11. 安全管理措置</h2>
+      <ul>
+        <li><b>通信の安全管理：</b>HTTPS による暗号化通信により、ページ内容の盗聴・改ざんを防止します</li>
+        <li><b>必要最小限の原則：</b>本サイトにはフォームがなく個人情報を取得しないため、漏えいリスクを源泉から低減しています。メール・電話・WeChat でご提供いただいた情報は、ご相談への返信目的に限り、胡鍵弁護士本人および権限を付与された助手が取り扱います</li>
+        <li><b>管理画面を設けません：</b>本サイトは静的ページであり、パスワード認証を要する管理画面も相談データベースも存在しません</li>
+        <li><b>漏えい等への対応：</b>個人情報の漏えい・滅失・毀損等が生じた場合は、直ちに是正措置を講じ、法令に従いご本人および監督機関へ通知します</li>
+      </ul>
+    </section>
+
+    <section class="block" id="ja-12">
+      <h2>12. 本方針の変更</h2>
+      <p>業務内容の変更、法令の改正、技術構成の変更等に伴い、本方針を変更することがあります。変更後の内容は本ページに掲載し、冒頭の「最終更新日」を改定します。</p>
+      <p>利用目的、取扱方法、取得する情報の種類に実質的な変更が及ぶ場合は、目立つ方法でお知らせし、必要に応じてあらためて同意をいただきます。</p>
+    </section>
+
+    <section class="block" id="ja-13">
+      <h2>13. お問い合わせ</h2>
+      <p>本方針および個人情報の取扱いに関するご質問・ご意見・ご請求は、下記までご連絡ください。</p>
+      <dl class="kv">
+        <dt>メール</dt><dd><a class="inline" href="mailto:hujian@bhslaw.cn">hujian@bhslaw.cn</a></dd>
+        <dt>電話</dt><dd><a class="inline" href="tel:+8618616207656">+86 186 1620 7656</a></dd>
+        <dt>所在地</dt><dd>中国上海市黄浦区吉安路 111 号 太平洋新天地 T1 棟 19 階</dd>
+      </dl>
+      <p style="margin-top:14px;color:var(--muted);font-size:13px;">本方針の正文は簡体字中国語版とし、日本語版は参考訳です。相違が生じた場合は簡体字中国語版を優先します。</p>
+    </section>
+
+  </div>
+
+  <footer class="footnote">
+    <div>本政策提供简体中文、日本語 两个版本。各语种表述如有歧义，以简体中文版本为准。</div>
+    <div style="margin-top:6px;">本方針は簡体字中国語版および日本語版を提供しています。相違が生じた場合は簡体字中国語版を優先します。</div>
+    <div style="margin-top:10px;"><a href="index.html">← 返回简介页 / プロフィールに戻る</a></div>
+  </footer>
+</div>
+
+<script>
+  (function(){
+    var btns = document.querySelectorAll('#langs button');
+    var panes = document.querySelectorAll('.pane');
+    var T = {
+      zh: {t:'隐私政策 · 个人信息处理告知', s:'PRIVACY POLICY',
+           m:'生效日期：2026 年 11 月 5 日　|　最近更新：2026 年 11 月 18 日'},
+      ja: {t:'プライバシーポリシー', s:'個人情報の取扱いについて',
+           m:'施行日：2026 年 11 月 5 日　|　最終改定：2026 年 11 月 18 日'}
+    };
+    function apply(l){
+      btns.forEach(function(b){ b.classList.toggle('active', b.dataset.l === l); });
+      panes.forEach(function(p){ p.classList.toggle('active', p.dataset.l === l); });
+      document.documentElement.lang = (l === 'ja') ? 'ja' : 'zh-CN';
+      document.getElementById('pageTitle').textContent = T[l].t;
+      document.getElementById('pageSub').textContent = T[l].s;
+      document.getElementById('pageMeta').textContent = T[l].m;
+      try { localStorage.setItem('hj_pp_lang', l); localStorage.setItem('hj-lang', l); } catch(e){}
+      try { document.dispatchEvent(new CustomEvent('hjlangchange', {detail:{lang:l}})); } catch(e){}
+    }
+    btns.forEach(function(b){
+      b.addEventListener('click', function(){ apply(b.dataset.l); window.scrollTo({top:0,behavior:'smooth'}); });
+    });
+    // 记住上次选择 / 按浏览器语言初始化
+    var saved = null;
+    try { saved = localStorage.getItem('hj_pp_lang'); } catch(e){}
+    var init = saved || ((navigator.language||'').toLowerCase().indexOf('ja') === 0 ? 'ja' : 'zh');
+    apply(init);
+  })();
+</script>
+<script src="consult-widget.js?v=3"></script>
+</body>
+</html>

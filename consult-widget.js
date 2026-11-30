@@ -1,4 +1,4 @@
-/* 全站共享：浮动咨询入口。仅使用静态文案，不读取或回传任何个人信息。 */
+/* 全站共享：浮动咨询入口。仅使用静态文案，不读取或回传任何个人信息，不使用本地存储。 */
 (function () {
   'use strict';
   var LABELS = {
@@ -22,7 +22,7 @@
     }
   };
   function cur() {
-    try { return localStorage.getItem('hj-lang') || 'ja'; } catch (e) { return 'ja'; }
+    return 'ja';
   }
   var fab = document.createElement('button');
   fab.id = 'hj-fab';

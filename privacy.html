@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="ja">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>隐私政策 · プライバシーポリシー｜胡键律师</title>
+<title>プライバシーポリシー｜胡鍵（フジェン）弁護士</title>
 <link rel="canonical" href="https://lawyerhujian.github.io/privacy.html">
 <meta property="og:url" content="https://lawyerhujian.github.io/privacy.html">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="zh_CN">
-<link rel="alternate" hreflang="zh-CN" href="https://lawyerhujian.github.io/privacy.html">
+<meta property="og:locale" content="ja_JP">
+<link rel="alternate" hreflang="ja" href="https://lawyerhujian.github.io/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://lawyerhujian.github.io/privacy.html">
 <meta name="robots" content="index,follow">
-<meta name="description" content="胡键律师个人网站隐私政策与个人信息处理告知（简体中文 / 日本語）">
+<meta name="description" content="上海博和漢商法律事務所・胡鍵（フジェン）弁護士のプライバシーポリシーおよび個人情報の取扱いに関するご案内（日本語／簡体字中国語）。">
 <link rel="stylesheet" href="consult-widget.css?v=3">
 <style>
   :root{
@@ -97,10 +97,10 @@
 
 <div class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="index.html">胡键律师 · 多语言简介<small>HU JIAN · MULTILINGUAL PROFILE</small></a>
+    <a class="brand" href="index.html">胡鍵（フジェン）弁護士<small>SHANGHAI</small></a>
     <div class="langs" id="langs">
-      <button data-l="zh" class="active">中文</button>
-      <button data-l="ja">日本語</button>
+      <button data-l="zh">中文</button>
+      <button data-l="ja" class="active">日本語</button>
     </div>
   </div>
 </div>
@@ -113,7 +113,7 @@
   </div>
 
   <!-- ===================== 简体中文 ===================== -->
-  <div class="pane active" data-l="zh">
+  <div class="pane" data-l="zh">
 
     <section class="block">
       <h2>目录</h2>
@@ -224,7 +224,7 @@
         <tr><td>（无）</td><td>—</td><td>本网站不向访问者下发任何 Cookie。</td></tr>
       </table>
       <p>本网站<b>不使用</b>广告 Cookie、第三方统计 Cookie 或跨站追踪技术，也不设置任何本地存储（localStorage）项目。</p>
-      <p>首页语言切换会记住您选择的语言偏好（存于浏览器 localStorage），该项仅记录语言代码（zh / en / ja），不涉及任何个人信息。您可通过浏览器设置清除该项，不影响页面使用。</p>
+      <p>本网站不在浏览器中保存语言偏好；每次打开均以日文显示，可通过页面按钮临时切换语言，不涉及任何个人信息。</p>
       <p>您可通过浏览器设置拒绝或删除 Cookie，但可能影响页面正常显示。</p>
     </section>
 
@@ -280,7 +280,7 @@
   </div>
 
   <!-- ===================== 日本語 ===================== -->
-  <div class="pane" data-l="ja">
+  <div class="pane active" data-l="ja">
 
     <section class="block">
       <h2>目次</h2>
@@ -392,7 +392,7 @@
       </table>
       <p>本サイトでは、広告 Cookie、第三者アクセス解析 Cookie、クロスサイトトラッキングは<b>使用していません</b>。</p>
       <p>本サイトでは、管理用のローカルストレージ（localStorage）項目は一切使用していません。</p>
-      <p>トップページの言語切替の際、選択言語をブラウザの localStorage に保存します（zh / en / ja の言語コードのみ）。この項目には個人情報は含まれません。ブラウザ設定から削除してもページの閲覧には影響しません。</p>
+      <p>本サイトは言語設定をブラウザに保存しません。常に日本語で開き、ページ内のボタンで一時的に言語を切り替えられます。個人情報は一切含まれません。</p>
       <p>ブラウザで Cookie やローカルストレージを無効にしている場合、言語設定が保持されなくなることがあります。</p>
     </section>
 
@@ -470,17 +470,13 @@
       document.getElementById('pageTitle').textContent = T[l].t;
       document.getElementById('pageSub').textContent = T[l].s;
       document.getElementById('pageMeta').textContent = T[l].m;
-      try { localStorage.setItem('hj_pp_lang', l); localStorage.setItem('hj-lang', l); } catch(e){}
       try { document.dispatchEvent(new CustomEvent('hjlangchange', {detail:{lang:l}})); } catch(e){}
     }
     btns.forEach(function(b){
       b.addEventListener('click', function(){ apply(b.dataset.l); window.scrollTo({top:0,behavior:'smooth'}); });
     });
-    // 记住上次选择 / 按浏览器语言初始化
-    var saved = null;
-    try { saved = localStorage.getItem('hj_pp_lang'); } catch(e){}
-    var init = saved || ((navigator.language||'').toLowerCase().indexOf('ja') === 0 ? 'ja' : 'zh');
-    apply(init);
+    // 本站面向日本客户：始终以日文打开；按钮可临时切换，但不写入浏览器记忆
+    apply('ja');
   })();
 </script>
 <script src="consult-widget.js?v=3"></script>

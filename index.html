@@ -673,18 +673,7 @@
   </div>
 </footer>
 
-<script nonce="17dd9fe9ea433108d2e6df376793b788f529f855e53fa6d5">
-  // 支持 ?lang=zh|en|ja 直达指定语言；无参数则强制日文，不保留浏览器记忆
-  try {
-    var q = new URLSearchParams(window.location.search).get('lang');
-    if (q === 'zh' || q === 'en' || q === 'ja') {
-      localStorage.setItem('hj-lang', q);
-    } else {
-      localStorage.removeItem('hj-lang');
-    }
-  } catch (e) {}
-</script>
-<script src="consult-widget.js?v=3"></script>
+<script src="consult-widget.js?v=4"></script>
 <script nonce="17dd9fe9ea433108d2e6df376793b788f529f855e53fa6d5">
   const btns = document.querySelectorAll('#langs button');
   const panes = document.querySelectorAll('.pane');

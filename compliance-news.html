@@ -88,18 +88,18 @@
 
   <div class="wrap">
     <div class="head">
-      <h1>网信动态 · 新规速递</h1>
-      <div class="desc">自动同步国家网信办（CAC）公开发布的数据合规相关法规、征求意见稿、备案公告等文件。每日更新，点击标题可直达官方原文。</div>
+      <h1>中国CAC法規動向・新規速報</h1>
+      <div class="desc">国家インターネット情報弁公室（CAC）が公表したデータコンプライアンス関連の法規・意見募集稿・备案公告などを自動同期しています。毎日更新され、タイトルをクリックすると公式原文に移動します。</div>
       <div style="margin-top:12px;padding:11px 14px;background:rgba(255,255,255,.08);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;"><strong style="color:#f0e2bf;">【日本語のご案内】</strong> <span style="color:#eef3ee;">本ページは、国家インターネット情報弁公室（CAC）が公表したデータコンプライアンス関連の法規・意見募集稿・备案公告を自動で同期し掲載しているコーナーです。中国のデータ関連規制の最新動向を継続的にご確認いただけます。</span></div>
-      <div class="meta">共 <b id="total">—</b> 条 · 最新收录：<b id="upd">—</b> · 来源：<b>国家互联网信息办公室</b></div>
-      <div class="switch">相关索引：<a href="ai-compliance-news.html">行业新闻观察 →</a>　|　<a href="dcp.html">常用数据合规法律法规索引 →</a>　|　<a href="standards.html">常用数据合规国家标准索引 →</a>　|　<a href="laws.html">全部业务相关法律法规 →</a></div>
+      <div class="meta">収録 <b id="total">—</b> 件 · 最新収録：<b id="upd">—</b> · 出典：<b>国家インターネット情報弁公室</b></div>
+      <div class="switch">関連索引：<a href="ai-compliance-news.html">業界ニュース観察 →</a>　|　<a href="dcp.html">中国データコンプライアンス法規索引 →</a>　|　<a href="standards.html">中国データコンプライアンス国家標準（GB/T）索引 →</a>　|　<a href="laws.html">中国 法規索引 →</a></div>
     </div>
 
     <div class="filters" id="filters">
-      <button type="button" data-f="all" class="active">全部</button>
-      <button type="button" data-f="draft">意见征询</button>
-      <button type="button" data-f="policy">政策法规</button>
-      <button type="button" data-f="filing">备案公告</button>
+      <button type="button" data-f="all" class="active">すべて</button>
+      <button type="button" data-f="draft">意見募集</button>
+      <button type="button" data-f="policy">政策・法規</button>
+      <button type="button" data-f="filing">備案公告</button>
     </div>
 
     <div id="newslist"></div>
@@ -107,7 +107,7 @@
     <div class="note"><b>说明：</b>本栏目由每日监测任务自动同步国家网信办公开信息，仅作查阅指引，不构成法律意见。文件标题、时间与内容以<a href="https://www.cac.gov.cn/" target="_blank" rel="noopener noreferrer">官方原文</a>为准。如需就具体事项获得法律意见，请通过首页咨询入口联系。</div>
   </div>
 
-  <footer class="footnote">© 2026 胡键律师 · <a href="privacy.html">隐私政策</a> · <a href="laws.html">全部业务相关法律法规</a> · <a href="dcp.html">常用数据合规法律法规索引</a> · <a href="standards.html">常用数据合规国家标准索引</a> · <a href="ai-compliance-news.html">行业新闻观察</a></footer>
+  <footer class="footnote">© 2026 胡鍵（フジェン）弁護士 · <a href="privacy.html">プライバシーポリシー</a> · <a href="laws.html">中国 法規索引</a> · <a href="dcp.html">中国データコンプライアンス法規索引</a> · <a href="standards.html">中国データコンプライアンス国家標準（GB/T）索引</a> · <a href="ai-compliance-news.html">業界ニュース観察</a></footer>
 
 <script src="compliance-news-data.js"></script>
 <script nonce="cn7d2e91a4b6f830c5e1a7d94f2b6083">
@@ -118,7 +118,7 @@
   var updEl = document.getElementById('upd');
   var filter = 'all';
   if (!data || !data.items || !data.items.length) {
-    root.textContent = '暂无数据，请稍后再试。';
+    root.textContent = 'データがありません。しばらくしてからお試しください。';
     return;
   }
   totalEl.textContent = data.count != null ? data.count : data.items.length;
@@ -129,36 +129,36 @@
     if (/备案|公告/.test(it.n)) return 'filing';
     return 'policy';
   }
-  function catName(c){ return c === 'draft' ? '意见征询' : (c === 'filing' ? '备案公告' : '政策法规'); }
+  function catName(c){ return c === 'draft' ? '意見募集' : (c === 'filing' ? '備案公告' : '政策・法規'); }
 
   function render(){
     root.textContent = '';
     var items = data.items.filter(function(it){ return filter === 'all' || category(it) === filter; });
-    if (!items.length) { root.textContent = '本分类暂无记录。'; return; }
+    if (!items.length) { root.textContent = 'この分類には記録がありません。'; return; }
     var lastMonth = '';
     var ul = null;
     items.forEach(function(it){
-      var month = (it.d || '').slice(0, 7) || '未标注日期';
+      var month = (it.d || '').slice(0, 7) || '日付未記載';
       if (month !== lastMonth) {
         lastMonth = month;
         var sec = document.createElement('section');
         sec.className = 'block';
         var h = document.createElement('h2');
         h.className = 'sec';
-        h.textContent = month.replace('-', ' 年 ') + ' 月';
+        h.textContent = month.replace('-', '年') + '月';
         ul = document.createElement('ul');
         ul.className = 'news';
         sec.appendChild(h); sec.appendChild(ul); root.appendChild(sec);
       }
       var li = document.createElement('li');
       var a = document.createElement('a');
-      a.className = 'ntitle'; a.textContent = it.n || '(无标题)';
+      a.className = 'ntitle'; a.textContent = it.n || '（無題）';
       a.href = it.u; a.target = '_blank'; a.rel = 'noopener noreferrer';
       li.appendChild(a);
       var meta = document.createElement('div');
       meta.className = 'nmeta';
       var tag = document.createElement('span');
-      tag.className = 'tag'; tag.textContent = it.s || '网信办';
+      tag.className = 'tag'; tag.textContent = it.s || '網信弁';
       meta.appendChild(tag);
       var date = document.createTextNode(it.d || '');
       meta.appendChild(date);

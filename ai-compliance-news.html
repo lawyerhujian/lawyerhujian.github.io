@@ -75,21 +75,21 @@
   </header>
   <div class="wrap">
     <div class="head">
-      <h1>行业新闻观察</h1>
-      <div class="meta">共 <b id="total">—</b> 条 · 最新收录：<b id="upd">—</b></div>
+      <h1>業界ニュース観察</h1>
+      <div class="meta">収録 <b id="total">—</b> 件 · 最新収録：<b id="upd">—</b></div>
       <div style="margin-top:12px;padding:11px 14px;background:rgba(255,255,255,.08);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;"><strong style="color:#f0e2bf;">【日本語のご案内】</strong> <span style="color:#eef3ee;">本ページは、AI・データコンプライアンス分野の最近の業界動向を、概要・具体的な内容・元リンク付きでご紹介するコーナーです。継続的に更新しています。</span></div>
-      <div class="switch">相关索引：<a href="compliance-news.html">合规动态 · 新规速递 →</a>　|　<a href="dcp.html">常用数据合规法律法规索引 →</a>　|　<a href="standards.html">国家标准索引 →</a></div>
+      <div class="switch">関連索引：<a href="compliance-news.html">中国CAC法規動向・新規速報 →</a>　|　<a href="dcp.html">中国データコンプライアンス法規索引 →</a>　|　<a href="standards.html">中国データコンプライアンス国家標準（GB/T）索引 →</a></div>
     </div>
     <div class="filters" id="filters">
-      <button type="button" data-f="all" class="active">全部</button>
-      <button type="button" data-f="监管政策">监管政策</button>
-      <button type="button" data-f="AI治理">AI 治理</button>
-      <button type="button" data-f="安全与隐私">安全与隐私</button>
-      <button type="button" data-f="产业动态">产业动态</button>
+      <button type="button" data-f="all" class="active">すべて</button>
+      <button type="button" data-f="监管政策">監管政策</button>
+      <button type="button" data-f="AI治理">AI ガバナンス</button>
+      <button type="button" data-f="安全与隐私">セキュリティ・プライバシー</button>
+      <button type="button" data-f="产业动态">産業動向</button>
     </div>
     <div id="newslist"></div>
   </div>
-  <footer class="footnote">© 2026 胡键律师 · <a href="privacy.html">隐私政策</a> · <a href="compliance-news.html">合规动态</a> · <a href="dcp.html">数据合规法律法规索引</a> · <a href="standards.html">国家标准索引</a></footer>
+  <footer class="footnote">© 2026 胡鍵（フジェン）弁護士 · <a href="privacy.html">プライバシーポリシー</a> · <a href="compliance-news.html">中国CAC法規動向・新規速報</a> · <a href="dcp.html">中国データコンプライアンス法規索引</a> · <a href="standards.html">中国データコンプライアンス国家標準（GB/T）索引</a></footer>
 
 <script src="ai-compliance-news-data.js"></script>
 <script nonce="cn7d2e91a4b6f830c5e1a7d94f2b6083">
@@ -97,25 +97,25 @@
   var data = window.AI_NEWS_DATA;
   var root = document.getElementById('newslist');
   var filter = 'all';
-  if (!data || !data.items || !data.items.length) { root.textContent = '暂无数据，请稍后再试。'; return; }
+  if (!data || !data.items || !data.items.length) { root.textContent = 'データがありません。しばらくしてからお試しください。'; return; }
   document.getElementById('total').textContent = data.count != null ? data.count : data.items.length;
   document.getElementById('upd').textContent = data.updatedAt || '—';
 
   function render(){
     root.textContent = '';
     var items = data.items.filter(function(it){ return filter === 'all' || it.c === filter; });
-    if (!items.length) { root.textContent = '本分类暂无记录。'; return; }
+    if (!items.length) { root.textContent = 'この分類には記録がありません。'; return; }
     var lastDate = '', ul = null;
     items.forEach(function(it){
       if (it.d !== lastDate) {
         lastDate = it.d;
         var sec = document.createElement('section'); sec.className = 'block';
-        var h = document.createElement('h2'); h.className = 'sec'; h.textContent = it.d || '未标注日期';
+        var h = document.createElement('h2'); h.className = 'sec'; h.textContent = it.d || '日付未記載';
         ul = document.createElement('ul'); ul.className = 'news';
         sec.appendChild(h); sec.appendChild(ul); root.appendChild(sec);
       }
       var li = document.createElement('li');
-      var a = document.createElement('a'); a.className = 'ntitle'; a.textContent = it.t || '(无标题)';
+      var a = document.createElement('a'); a.className = 'ntitle'; a.textContent = it.t || '（無題）';
       a.href = it.l && it.l[0] ? it.l[0].u : '#'; a.target = '_blank'; a.rel = 'noopener noreferrer';
       li.appendChild(a);
       var meta = document.createElement('div'); meta.className = 'nmeta';
@@ -126,7 +126,7 @@
       if (it.a) { var sm = document.createElement('div'); sm.className = 'nsum'; sm.textContent = it.a; li.appendChild(sm); }
       if (it.b) {
         var det = document.createElement('details'); det.className = 'detail';
-        var su = document.createElement('summary'); su.textContent = '展开具体内容';
+        var su = document.createElement('summary'); su.textContent = '詳細を表示';
         var bd = document.createElement('div'); bd.className = 'dbody'; bd.textContent = it.b;
         det.appendChild(su); det.appendChild(bd); li.appendChild(det);
       }

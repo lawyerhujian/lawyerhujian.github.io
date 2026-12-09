@@ -1,15 +1,20 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="ja">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>胡键律师｜数据合规·劳动人事·公司法务（上海）</title>
-<meta name="description" content="胡键律师，上海执业律师，专注数据合规（数据出境、个人信息保护、GDPR）、劳动人事、企业法律顾问与建筑工程，服务江浙沪企业。">
-<link rel="canonical" href="https://www.lawyerhujian.cn/">
-<meta property="og:url" content="https://www.lawyerhujian.cn/">
+<title>胡鍵（フジェン）弁護士｜中国・上海のデータコンプライアンス専門弁護士</title>
+<meta name="description" content="上海博和漢商法律事務所の胡鍵（フジェン）弁護士。日系企業向けに中国のデータコンプライアンス、個人情報保護法（PIPL）、データ越境移転、労働コンプライアンス、企業法務を日本語でサポート。20年の実務経験。">
+<link rel="canonical" href="https://lawyerhujian.github.io/">
+<meta property="og:url" content="https://lawyerhujian.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="zh_CN">
-<link rel="alternate" hreflang="x-default" href="https://www.lawyerhujian.cn/">
+<meta property="og:title" content="胡鍵（フジェン）弁護士｜中国・上海のデータコンプライアンス専門弁護士">
+<meta property="og:description" content="上海博和漢商法律事務所の胡鍵（フジェン）弁護士。日系企業向けに中国のデータコンプライアンス、個人情報保護法（PIPL）、データ越境移転、労働コンプライアンス、企業法務を日本語でサポート。20年の実務経験。">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="胡鍵（フジェン）弁護士｜中国・上海のデータコンプライアンス専門弁護士">
+<meta name="twitter:description" content="上海博和漢商法律事務所の胡鍵（フジェン）弁護士。日系企業向けに中国のデータコンプライアンス、個人情報保護法（PIPL）、データ越境移転、労働コンプライアンス、企業法務を日本語でサポート。20年の実務経験。">
+<link rel="alternate" hreflang="x-default" href="https://lawyerhujian.github.io/">
 <meta name="dateUpdate" content="2026-12-05">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'nonce-17dd9fe9ea433108d2e6df376793b788f529f855e53fa6d5'; connect-src 'self'">
 <link rel="stylesheet" href="consult-widget.css?v=3">
@@ -107,43 +112,73 @@
     .ratio{grid-template-columns:1fr;}
     section.block{padding:20px 16px;}
   }
-  /* 在线预约 / 直接联系 */
+  /* お問い合わせ・直接連絡 */
   .consult-sec{max-width:1080px;margin:0 auto 28px;padding:0 18px;}
   .consult-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 28px;box-shadow:0 6px 24px rgba(23,51,42,.06);}
   .consult-title{color:var(--navy);font-size:22px;font-weight:800;margin-bottom:8px;}
   .consult-desc{color:var(--muted);font-size:14px;margin-bottom:20px;}
-  .consult-form{display:grid;gap:16px;}
-  .field{display:flex;flex-direction:column;gap:6px;}
-  .field label{font-size:14px;font-weight:600;color:var(--ink);}
-  .req{color:#d9534f;}
-  .field input,.field textarea{font-family:inherit;font-size:14px;color:var(--ink);padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:#fafbf8;transition:.2s;width:100%;resize:vertical;}
-  .field input:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(191,159,95,.18);}
-  .consult-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
-  .consult-submit{background:var(--navy);color:#fff;border:none;padding:12px 26px;border-radius:24px;font-size:15px;font-weight:700;cursor:pointer;transition:.2s;}
-  .consult-submit:hover{background:var(--navy2);}
-  .consult-submit:disabled{opacity:.6;cursor:not-allowed;}
-  .consult-status{font-size:14px;font-weight:600;line-height:1.5;}
-  .consult-status.ok{color:#2e7d32;}
-  .consult-status.err{color:#d9534f;}
   .consult-direct{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line);font-size:14px;color:#34413b;}
   .consult-direct a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(23,51,42,.25);}
   .consult-direct a:hover{color:var(--gold);border-bottom-color:var(--gold);}
   .consult-privacy{font-size:12px;color:var(--muted);margin-top:14px;}
-  /* 隐私政策同意 */
-  .consent-row{border:1px solid var(--line);background:#fafbf8;border-radius:10px;padding:13px 15px;}
-  .consent-label{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:#34413b;line-height:1.6;cursor:pointer;}
-  .consent-label input[type=checkbox]{width:17px;height:17px;margin-top:2px;flex-shrink:0;accent-color:var(--navy);cursor:pointer;}
-  .consent-label a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(23,51,42,.3);}
-  .consent-label a:hover{color:var(--gold);border-bottom-color:var(--gold);}
-  .consent-label.err-text{color:#d9534f;}
 </style>
 <script type="application/ld+json" nonce="17dd9fe9ea433108d2e6df376793b788f529f855e53fa6d5">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "胡键律师｜数据合规·劳动人事·公司法务（上海）",
-  "url": "https://www.lawyerhujian.cn/",
-  "description": "胡键律师，上海执业律师，专注数据合规（数据出境、个人信息保护、GDPR）、劳动人事、企业法律顾问与建筑工程，服务江浙沪企业。"
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://lawyerhujian.github.io/#person",
+      "name": "胡鍵（フジェン）",
+      "alternateName": ["胡键", "Hu Jian"],
+      "url": "https://lawyerhujian.github.io/",
+      "jobTitle": "弁護士・データコンプライアンス専門家",
+      "description": "中国・上海を拠点とする弁護士。日系企業向けにデータコンプライアンス、個人情報保護、データ越境移転、労働法務を日本語で支援。",
+      "knowsLanguage": ["日本語", "中国語", "英語"],
+      "worksFor": { "@id": "https://lawyerhujian.github.io/#firm" }
+    },
+    {
+      "@type": "LegalService",
+      "@id": "https://lawyerhujian.github.io/#firm",
+      "name": "上海博和漢商法律事務所（BHS）",
+      "url": "https://lawyerhujian.github.io/",
+      "telephone": "+86 186 1620 7656",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "上海",
+        "addressCountry": "CN"
+      },
+      "areaServed": ["中国", "日本"],
+      "knowsAbout": ["データコンプライアンス", "個人情報保護法（PIPL）", "データセキュリティ法", "データ越境移転", "労働コンプライアンス", "日系企業法務", "企業法務"],
+      "employee": { "@id": "https://lawyerhujian.github.io/#person" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lawyerhujian.github.io/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "日本語で相談できますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "はい、日本語（ビジネスレベル）でのご相談に対応しています。中国・上海を拠点に、日系企業のデータコンプライアンス、個人情報保護、労働法務、企業法務を日本語でご案内します。" }
+        },
+        {
+          "@type": "Question",
+          "name": "中国のデータ越境移転について相談できますか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "はい。個人情報保護法（PIPL）、データセキュリティ法、サイバーセキュリティ法に基づくデータコンプライアンスおよびデータ越境移転に関する法務支援を行っています。" }
+        },
+        {
+          "@type": "Question",
+          "name": "日系企業の法務支援は可能ですか？",
+          "acceptedAnswer": { "@type": "Answer", "text": "日系企業への法務サービス、労働人事コンプライアンス、契約審査、商事紛争解決に注力し、訴訟・非訟務の双方で実務経験を有しています。" }
+        },
+        {
+          "@type": "Question",
+          "name": "所在地域と連絡方法を教えてください。",
+          "acceptedAnswer": { "@type": "Answer", "text": "上海博和漢商法律事務所（中国・上海市黄浦区）に所属しています。お電話（+86 186 1620 7656）またはメール（hujian@bhslaw.cn）にてご連絡ください。日本と中国は時差がありません。" }
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
@@ -151,11 +186,11 @@
 
 <div class="topbar">
   <div class="topbar-inner">
-    <div class="brand">胡键律师 · 多语言简介<small>HU JIAN · MULTILINGUAL PROFILE</small></div>
+    <div class="brand">胡鍵（フジェン）弁護士<small>中国・上海のデータコンプライアンス専門弁護士</small></div>
     <div class="langs" id="langs">
-      <button data-l="zh" class="active">中文</button>
+      <button data-l="zh">中文</button>
       <button data-l="en">English</button>
-      <button data-l="ja">日本語</button>
+      <button data-l="ja" class="active">日本語</button>
       
       
       
@@ -166,7 +201,7 @@
 <div class="wrap" id="wrap">
 
 <!-- ===================== 中文 ===================== -->
-<section class="pane active" data-l="zh">
+<section class="pane" data-l="zh">
   <div class="hero">
     <div class="hero-txt">
     <div class="name">胡键律师简介</div>
@@ -460,7 +495,7 @@
 </section>
 
 <!-- ===================== 日本語 ===================== -->
-<section class="pane" data-l="ja">
+<section class="pane active" data-l="ja">
   <div class="hero">
     <div class="hero-txt">
     <div class="name">胡鍵（フジェン）弁護士 プロフィール</div>
@@ -610,36 +645,12 @@
 
 <section id="consult" class="consult-sec">
   <div class="consult-card">
-    <h2 class="consult-title" id="f-title">在线预约</h2>
-    <p class="consult-desc" id="f-desc">如有数据合规、跨境传输、企业法务等法律服务需求，请留下您的联系方式与咨询事项，胡键律师团队将尽快与您联系。</p>
-    <form id="consult-form" class="consult-form" method="post" action="#" novalidate>
-      <div class="field">
-        <label for="c-name"><span id="f-lname">姓名</span> <span class="req">*</span></label>
-        <input id="c-name" name="name" type="text" maxlength="40" autocomplete="name" placeholder="您的称呼">
-      </div>
-      <div class="field">
-        <label for="c-contact"><span id="f-lcontact">联系方式</span> <span class="req">*</span></label>
-        <input id="c-contact" name="contact" type="text" maxlength="120" autocomplete="email" placeholder="手机 / 邮箱 / 微信">
-      </div>
-      <div class="field">
-        <label for="c-topic"><span id="f-ltopic">咨询事项</span> <span class="req">*</span></label>
-        <textarea id="c-topic" name="topic" rows="4" maxlength="1000" placeholder="简要描述您的法律需求（如：个人信息出境合规评估、企业数据合规体系搭建等）"></textarea>
-      </div>
-      <div class="consent-row">
-        <label class="consent-label" id="c-consent-label">
-          <input type="checkbox" id="c-consent" name="consent" value="1">
-          <span id="f-consent-text">我已阅读并同意 <a href="privacy.html" target="_blank" rel="noopener">《隐私政策 · 个人信息处理告知》</a>，同意按该政策处理我提交的个人信息。</span>
-        </label>
-      </div>
-      <div class="consult-actions">
-        <button type="submit" id="c-submit" class="consult-submit">提交预约</button>
-        <span id="consult-status" class="consult-status" role="status" aria-live="polite"></span>
-      </div>
-      <p class="consult-privacy">🔒 您提交的信息经 HTTPS 加密传输后安全保存于境内律师工作系统，仅用于与您取得联系，不会在页面公开展示，亦不会用于其他用途。详见 <a href="privacy.html" target="_blank" rel="noopener" style="color:var(--navy);font-weight:600;">隐私政策</a>。</p>
-    </form>
+    <h2 class="consult-title" id="f-title">お問い合わせ・ご相談</h2>
+    <p class="consult-desc" id="f-desc">データコンプライアンス、越境移転、企業法務に関するご相談は、お電話・メール・WeChatにて胡鍵弁護士までご連絡ください。</p>
     <div class="consult-direct">
-      不便填写？也可直接联系：<a href="tel:+8618616207656">186-1620-7656</a> · <a href="mailto:hujian@bhslaw.cn">hujian@bhslaw.cn</a> · 上海市黄浦区吉安路111号 太平洋新天地T1栋19楼
+      お電話・メール・WeChatでのご相談はこちら：<a href="tel:+8618616207656">+86 186 1620 7656</a> · <a href="mailto:hujian@bhslaw.cn">hujian@bhslaw.cn</a> · 上海市黄浦区吉安路111号 太平洋新天地T1棟19階
     </div>
+    <p class="consult-privacy">本ページは静的な情報提供ページです。オンラインフォームは設けておらず、個人情報の収集・保存は行いません。お電話・メール・WeChatを通じてご提供いただいた情報は、<a href="privacy.html" target="_blank" rel="noopener" style="color:var(--navy);font-weight:600;">プライバシーポリシー</a>に従って取り扱います。</p>
   </div>
 </section>
 
@@ -670,136 +681,43 @@
 <script nonce="17dd9fe9ea433108d2e6df376793b788f529f855e53fa6d5">
   const btns = document.querySelectorAll('#langs button');
   const panes = document.querySelectorAll('.pane');
-  const FALLBACK = '请稍后重试，或直接拨打 186-1620-7656 / 发邮件至 hujian@bhslaw.cn。';
-  const FORM_I18N = {
+  const PAGE_I18N = {
     zh: {
-      title:'在线预约', desc:'如有数据合规、跨境传输、企业法务等法律服务需求，请留下您的联系方式与咨询事项，胡键律师团队将尽快与您联系。',
-      lname:'姓名', lcontact:'联系方式', ltopic:'咨询事项',
-      pname:'您的称呼', pcontact:'手机 / 邮箱 / 微信', ptopic:'简要描述您的法律需求（如：个人信息出境合规评估、企业数据合规体系搭建等）',
-      consent:'我已阅读并同意 <a href="privacy.html" target="_blank" rel="noopener">《隐私政策 · 个人信息处理告知》</a>，同意按该政策处理我提交的个人信息。',
-      submit:'提交预约', sending:'提交中…',
-      empty:'请填写姓名、联系方式与咨询事项后再提交。',
-      consentErr:'请先阅读并勾选同意《隐私政策》后再提交。',
-      rate:'提交过于频繁，请稍后再试，或直接致电 186-1620-7656。',
-      ok:'✅ 提交成功！胡键律师团队会尽快与您联系。', fail:'⚠️ 提交未成功，' + FALLBACK
+      title:'联系咨询', desc:'如有数据合规、跨境传输、企业法务等法律服务需求，欢迎通过电话、邮件或微信与胡键律师联系。'
     },
     en: {
-      title:'Book a Consultation', desc:'For legal matters regarding data compliance, cross-border transfers or corporate affairs, please leave your contact details and a short description. Attorney Hu Jian’s team will contact you shortly.',
-      lname:'Name', lcontact:'Contact', ltopic:'Inquiry',
-      pname:'Your name', pcontact:'Mobile / email / WeChat', ptopic:'Briefly describe your legal needs (e.g. cross-border data transfer assessment, data compliance system building)',
-      consent:'I have read and agree to the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy · Personal Information Notice</a>, and consent to the processing of the information submitted.',
-      submit:'Submit request', sending:'Submitting…',
-      empty:'Please fill in your name, contact details and inquiry before submitting.',
-      consentErr:'Please read and tick the Privacy Policy before submitting.',
-      rate:'Too many submissions. Please try later, or call +86 186 1620 7656.',
-      ok:'✅ Submitted. Attorney Hu Jian’s team will contact you shortly.', fail:'⚠️ Submission failed, ' + FALLBACK
+      title:'Contact', desc:'For legal matters regarding data compliance, cross-border transfers or corporate affairs, please contact Attorney Hu Jian by phone, email or WeChat.'
     },
     ja: {
-      title:'お問い合わせ・ご相談の予約', desc:'データコンプライアンス、越境移転、企業法務に関するご相談は、ご連絡先とご相談内容をご記入ください。胡鍵弁護士のチームより折り返しご連絡いたします。',
-      lname:'お名前', lcontact:'ご連絡先', ltopic:'ご相談内容',
-      pname:'ご氏名', pcontact:'携帯電話 / メール / WeChat', ptopic:'ご相談内容を簡潔にご記入ください（例：個人情報の国外移転評価、データコンプライアンス体制構築）',
-      consent:'<a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー（個人情報の取扱いに関する告知）</a>をお読みになり、ご同意のうえ送信してください。',
-      submit:'送信する', sending:'送信中…',
-      empty:'お名前・ご連絡先・ご相談内容をご記入ください。',
-      consentErr:'プライバシーポリシーをご確認のうえ、同意にチェックを入れてください。',
-      rate:'送信が集中しています。しばらくしてから、またはお電話（186-1620-7656）にてご連絡ください。',
-      ok:'✅ 送信が完了しました。胡鍵弁護士のチームよりご連絡いたします。', fail:'⚠️ 送信できませんでした。' + FALLBACK
+      title:'お問い合わせ・ご相談', desc:'データコンプライアンス、越境移転、企業法務に関するご相談は、お電話・メール・WeChatにて胡鍵弁護士までご連絡ください。'
     }
   };
-  function activeLang() {
-    const b = document.querySelector('#langs button.active');
-    return b ? b.dataset.l : 'ja';
-  }
   function applyLang(l, persist) {
-    const t = FORM_I18N[l] || FORM_I18N.ja;
+    const t = PAGE_I18N[l] || PAGE_I18N.ja;
     btns.forEach(x=>x.classList.toggle('active', x.dataset.l===l));
     panes.forEach(p=>p.classList.toggle('active', p.dataset.l===l));
     document.documentElement.lang = (l==='zh')?'zh-CN':(l==='en')?'en':'ja';
     document.getElementById('f-title').textContent = t.title;
     document.getElementById('f-desc').textContent = t.desc;
-    document.getElementById('f-lname').textContent = t.lname;
-    document.getElementById('f-lcontact').textContent = t.lcontact;
-    document.getElementById('f-ltopic').textContent = t.ltopic;
-    document.getElementById('c-name').placeholder = t.pname;
-    document.getElementById('c-contact').placeholder = t.pcontact;
-    document.getElementById('c-topic').placeholder = t.ptopic;
-    document.getElementById('f-consent-text').innerHTML = t.consent;
-    document.getElementById('c-submit').textContent = t.submit;
     if (persist) {
-      try { localStorage.setItem('hj-lang', l); } catch (e) {}
       document.dispatchEvent(new CustomEvent('hjlangchange', { detail: { lang: l } }));
     }
   }
-  let initial = 'zh';
-  try { initial = localStorage.getItem('hj-lang') || 'zh'; } catch (e) {}
-  if (!FORM_I18N[initial]) initial = 'zh';
+  // 默认日文；?lang=zh|en|ja 可按参数直达；不写入本地存储
+  let initial = 'ja';
+  try {
+    const q = new URLSearchParams(window.location.search).get('lang');
+    if (q && PAGE_I18N[q]) initial = q;
+  } catch (e) {}
+  if (!PAGE_I18N[initial]) initial = 'ja';
   applyLang(initial, false);
+  document.dispatchEvent(new CustomEvent('hjlangchange', { detail: { lang: initial } }));
   btns.forEach(b=>{
     b.addEventListener('click',()=>{
       applyLang(b.dataset.l, true);
       window.scrollTo({top:0,behavior:'smooth'});
     });
   });
-
-  /* ── 在线预约：留言写入本服务器 SQLite，不经过任何第三方 ── */
-  const LOCAL_LEADS_API = '/api/leads';
-  const consultForm = document.getElementById('consult-form');
-  const cStatus = document.getElementById('consult-status');
-  const cSubmit = document.getElementById('c-submit');
-
-  function setStatus(msg, kind) {
-    if (!cStatus) return;
-    cStatus.textContent = msg;
-    cStatus.className = 'consult-status' + (kind ? ' ' + kind : '');
-  }
-
-  if (consultForm) {
-    consultForm.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      setStatus('', '');
-      const lang = activeLang();
-      const t = FORM_I18N[lang] || FORM_I18N.ja;
-      const name = document.getElementById('c-name').value.trim();
-      const contact = document.getElementById('c-contact').value.trim();
-      const topic = document.getElementById('c-topic').value.trim();
-      if (!name || !contact || !topic) {
-        setStatus(t.empty, 'err');
-        return;
-      }
-      /* 个人信息处理告知同意（个保法第 14、17 条）：未勾选不得提交 */
-      const consentEl = document.getElementById('c-consent');
-      const consentLabel = document.getElementById('c-consent-label');
-      if (consentEl && !consentEl.checked) {
-        consentLabel.classList.add('err-text');
-        setStatus(t.consentErr, 'err');
-        consentEl.focus();
-        return;
-      }
-      if (consentLabel) consentLabel.classList.remove('err-text');
-      cSubmit.disabled = true;
-      cSubmit.textContent = t.sending;
-      try {
-        const res = await fetch(LOCAL_LEADS_API, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ name, contact, topic, lang, source: 'profile' })
-        });
-        const data = await res.json().catch(() => null);
-        if (res.status === 429) {
-          setStatus(t.rate, 'err');
-          return;
-        }
-        if (!res.ok || !data || !data.ok) throw new Error('local api failed');
-        setStatus(t.ok, 'ok');
-        consultForm.reset();
-      } catch (err) {
-        setStatus(t.fail, 'err');
-      } finally {
-        cSubmit.disabled = false;
-        cSubmit.textContent = t.submit;
-      }
-    });
-  }
 
 </script>
 </body>

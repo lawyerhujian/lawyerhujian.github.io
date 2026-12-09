@@ -1,42 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.lawyerhujian.cn/</loc>
+    <loc>https://lawyerhujian.github.io/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.lawyerhujian.cn/dcp.html</loc>
+    <loc>https://lawyerhujian.github.io/dcp.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.lawyerhujian.cn/laws.html</loc>
+    <loc>https://lawyerhujian.github.io/laws.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.lawyerhujian.cn/standards.html</loc>
+    <loc>https://lawyerhujian.github.io/standards.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.lawyerhujian.cn/compliance-news.html</loc>
+    <loc>https://lawyerhujian.github.io/compliance-news.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.lawyerhujian.cn/ai-compliance-news.html</loc>
+    <loc>https://lawyerhujian.github.io/ai-compliance-news.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.lawyerhujian.cn/weekly-legal-updates.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.lawyerhujian.cn/privacy.html</loc>
+    <loc>https://lawyerhujian.github.io/privacy.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
